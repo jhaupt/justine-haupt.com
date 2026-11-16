@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="Open SourceRotary Cellphone" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="Justine Haupt">
+    <title>Open Source Rotary Cellphone</title>
+    <!-- Bootstrap core CSS -->
+    <link href="bootstrap/css/bootstrap.css" rel="stylesheet">
+    <!-- Custom styles for this template -->
+    <link href="style.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=EB+Garamond">
+  </head>
+  <body>
+    <div class="container"> </div>
+    <div class="row">
+      <p class="ml-3"><a href="/"><i>home</i></a></p>
+    </div>
+    <!-- Bootstrap core JavaScript
+    ================================================== -->
+    <!-- Placed at the end of the document so the pages load faster -->
+    <div class="row justify-content-center">
+      <div class="col-md-7 text-center" style="font-family: EB Garamond;"> <br>
+        <br>
+        <h2 class="text-center">For the <i>new</i> rotary cell phone click
+          here: <a href="https://skysedge.com/telecom/RUSP/index.html">Rotary
+            Un-Smartphone</a> </h2>
+        <br>
+        <br>
+        <br>
+        <br>
+        <h4>A quick history: This project went viral in early 2020.
+          Concurrently, I was in the process of starting an open source tech
+          company (<a href="http://www.skysedge.com/">Sky's Edge</a>) for
+          robotics, but everyone was asking me to sell the rotary cell phone. I
+          reluctantly released a kit-version of the project described on this
+          page, which I maintain for posterity, of which just over a hundred
+          were sold. Having resigned myself to making un-smartphones a
+          significant part of Sky's Edge, I concluded early on that there should
+          be a much more refined, well-thought out version of the phone that
+          would be easier to build, made from injection molded parts, operate on
+          the LTE networks, and possibly even be something that I could produce
+          as a ready-made phone. I'm now accepting pre-orders for this new
+          version (in kit-form), which I intend to start shipping as soon as the
+          global chip shortage allows me to. Note that these pre-orders are
+          financing the production of the phone (like Kickstarter, but without
+          actually using Kickstarter). Naturally, it's all still open source and
+          I'll publicize the design data as soon as it's ready to ship. For
+          that, click the "Rotary Un-Smartphone" link at the top of this page. </h4>
+        <br>
+        <h2 class="text-center">Rotary Cellphone (Original Project Post)</h2>
+        <br>
+        <img src="RotaryCell1.JPG" style="max-width:50%;height:auto;"> <br>
+        <br>
+        <h3> </h3>
+        <h4>
+          <p>Originally Posted February 10th, 2020:</p>
+        </h4>
+        <p>Why a rotary cellphone? Because in a finicky, annoying, touchscreen
+          world of hyperconnected people using phones they have no control over
+          or understanding of, I wanted something that would be entirely mine,
+          personal, and absolutely tactile, while also giving me an excuse for
+          not texting.&nbsp;</p>
+        <p><span style="font-size: 1rem;">The point isn't to be anachronistic.
+            It's to show that it's possible to have a perfectly usable phone
+            that goes as far from having a touchscreen as I can imagine, and
+            which in some ways may actually be <i>more</i> functional. More
+            functional how?&nbsp;</span></p>
+        <p> </p>
+        <ul>
+          <li>Real, removable antenna with an SMA connector. Receptions is
+            excellent, and if I really want to I could always attach a
+            directional antenna.</li>
+          <li>When I want a phone I don't have to navigate through menus to get
+            to the phone "application". That's bullshit.</li>
+          <li>If I want to call my husband, I can do so by pressing a single
+            dedicated physical key which is dedicated to him. No menus. The
+            point isn't to use the rotary dial every single time I want to make
+            a call, which would get tiresome for daily use. The people I call
+            most often are stored, and if I have to dial a new number or do
+            something like set the volume, then I can use the fun and
+            satisfying-to-use rotary dial.</li>
+          <li>Nearly instantaneous, high resolution display of signal strength
+            and battery level. No signal metering lag, and my LED bargraph gives
+            10 increments of resolution instead of just 4.</li>
+          <li>The ePaper display is bistatic, meaning it doesn't take any energy
+            to display a fixed message.</li>
+          <li>When I want to change something about the phone's behavior, I just
+            do it.</li>
+          <li>The power switch is an actual slide switch. No holding down a
+            stupid button to make it turn off and not being sure it really is
+            turning off or what.</li>
+        </ul>
+        <p><span style="font-size: 1rem;">So it's not just a show-and-tell
+            piece... My intent is to use it as my primary phone. It fits in a
+            pocket; It's reasonably compact; calling the people I most often
+            call is <i>faster</i> than with my old phone, and the battery lasts
+            almost 24 hours.</span></p>
+        <h4><br>
+        </h4>
+        <h4>Open Source Design:</h4>
+        <h4>3/21/2020 UPDATE: The latest version of all this information will be
+          kept <a href="http://skysedge.us/unsmartphones/rotarycellphone_3g/">here</a>
+          instead. The below links are left intact for posterity.</h4>
+        <li>The build notes will be updated soon and can be found <a href="http://justine-haupt.com/rotarycellphone/build">here</a></li>
+        <li>The build video is <a href="https://youtu.be/0euCWf0FpOA">here</a></li>
+        <li>The firmware is on github <a href="https://github.com/jhaupt/RotaryCellphone">here</a>
+          (please contribute)</li>
+        <li>The latest KiCad files (the complete electrical design) are <a href="/rotarycellphone/designfiles">here</a></li>
+        <li>The STL files for the 3D printed enclosure and buttons are on the
+          Thingiverse <a href="https://www.thingiverse.com/thing:4161708">here</a></li>
+        <h4><br>
+        </h4>
+        <h4>Project History:</h4>
+        <p>Originally I was intent on making this a quick and dirty project. I
+          laid everything out flat to make a proof of principle phone and used
+          an Arduino Micro as the controller:</p>
+        <img src="RotaryCellphone_proof_of_principle.JPG" style="max-width:50%;height:auto;">
+        <p><br>
+        </p>
+        <p>Then I thought I'd just stuff it into a 3D printed enclosure. Let's
+          call this v1:</p>
+        <img src="RotaryCellphone_v1.JPG" style="max-width:50%;height:auto;"> </div>
+      <div class="col-md-7 text-center" style="font-family: EB Garamond;">
+        <p><br>
+        </p>
+        <p>But this proved hopelessly delicate. Couldn't open it to fix
+          something without breaking something else. OK, I guess a board layout
+          is warranted. Did that and came up with v2:</p>
+        <img src="RotaryCellphone_v2_Innards_Top.JPG" style="max-width:50%;height:auto;">
+        <br>
+        <br>
+        <img src="RotaryCellphone_v2_1.JPG" style="max-width:50%;height:auto;">
+        <br>
+        <br>
+        <img src="RotaryCellphone_v2_2.JPG" style="max-width:50%;height:auto;">
+        <br>
+        <br>
+        <img src="RotaryCellphone_v2_3.JPG" style="max-width:50%;height:auto;">
+      </div>
+      <div class="col-md-7 text-center" style="font-family: EB Garamond;">
+        <p><br>
+        </p>
+        <p>It worked but had all sorts of issues. Battery life less than 2
+          hours. Used the Adafruit FONA 2G, which was a big mistake because I
+          didn't realize the 2G networks are shutting down. Tantalizingly close
+          to having the phone I really wanted.&nbsp;</p>
+        <p>New design again. This is the final/current version. Whereas v2 used
+          the ATmega2560 microcontroller, v3 uses the ATmega2560V, which is the
+          low-power version of the chip. It's programmed in the Arduino IDE as
+          though it's an Arduino Mega2560.</p>
+        <p>Top level schematic:</p>
+        <img src="designfiles/RotaryCellphone_Schematic_TopLevel.png" style="max-width:50%;height:auto;">
+        <br>
+        <br>
+        <p>USB bridge:</p>
+        <img src="designfiles/RotaryCellphone_Schematic_USBBridge.png" style="max-width:50%;height:auto;">
+        <br>
+        This doesn't work. The bastard: <br>
+        <img src="designfiles/RotaryCellphone_Schematic_VibMotor.png" style="max-width:50%;height:auto;">
+        <br>
+        The layout looks like this. All the real KiCad design files are
+        available in the link above: <br>
+        <img src="designfiles/RotaryCellPhone_Layout.png" style="max-width:80%;height:auto;">
+        <br>
+        <br>
+        <p>Debugging the serial connection to the FONA:</p>
+        <img src="P1080634.JPG" style="max-width:50%;height:auto;"> <br>
+        <br>
+        <p>Note the Rigol MSO1104Z in the background. A WONDERFUL random present
+          from my husband David one year:</p>
+        <img src="P1080637.JPG" style="max-width:50%;height:auto;"> <br>
+        <br>
+        <p>Complete, top down:</p>
+        <img src="RotaryCell2.JPG" style="max-width:50%;height:auto;"> <br>
+        <p><br>
+        </p>
+        <p>Showing the ePaper display:</p>
+        <img src="RotaryCell5.JPG" style="max-width:50%;height:auto;">
+        <p><br>
+          The curved ePaper&nbsp; on tha back was a later development in the
+          creative process but it's now my favorite part. I think of the screen
+          as having two sections... the part that's facing toward the top of the
+          phone, and the part that's wholly on the back. In this way I can have
+          relevant messages display on the top part "pager style", like the most
+          recent missed call:</p>
+        <img src="RotaryCell7.JPG" style="max-width:50%;height:auto;">
+        <p><br>
+          <br>
+          And still have the back available for other messages, or for&nbsp;
+          contacts lists, etc:</p>
+        <img src="RotaryCell_ePaperMessage.JPG" style="max-width:50%;height:auto;">
+        <p><br>
+          <br>
+          Another view:&nbsp;</p>
+        <img src="RotaryCell3.JPG" style="max-width:50%;height:auto;">
+        <p><br>
+        </p>
+        <img src="P1080783.JPG" style="max-width:50%;height:auto;">
+        <p><br>
+        </p>
+      </div>
+      <br>
+    </div>
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/popper.js"></script>
+    <script src="bootstrap/js/bootstrap.min.js"></script>
+  </body>
+</html>

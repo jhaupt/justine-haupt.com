@@ -1,0 +1,3 @@
+(fp_lib_table
+  (lib (name interceptor)(type KiCad)(uri "$(KIPRJMOD)/interceptor.pretty")(options "")(descr ""))
+)

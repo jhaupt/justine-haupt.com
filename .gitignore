@@ -1,0 +1,7 @@
+# Local helper files (not part of the website)
+publish.sh
+site-files.txt
+# Editor / OS junk
+*~
+.DS_Store
+Thumbs.db
