@@ -1,184 +1,110 @@
 <!DOCTYPE html>
-<!--
-    Ion by TEMPLATED    templated.co @templatedco    Released for free under the Creative Commons Attribution 3.0 license (templated.co/license)    ==    Modified heavily by David van Popering    ==-->
 <html lang="en">
-  <head>
-    <meta http-equiv="content-type" content="text/html; charset=utf-8">
-    <title>BlimpDrive Electric Paramotor</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="icon" href="http://www.skysedge.us/images/favicon.png" sizes="32x32">
-    <meta property="og:image" content="http://www.skysedge.us/images/favicon.png">
-    <!-- title>Left Sidebar - Ion by TEMPLATED</title-->
-    <meta content="paramotor, electric, blimp drive, blimpdrive" name="keywords">
-    <meta content="Using openpilot on an NVIDIA Jetson" name="description">
-    <!--[if lte IE 8]><script src="js/html5shiv.js"></script><![endif]-->
-    <script src="./js/jquery.min.js">
-    </script>
-    <script src="./js/skel.min.js">
-    </script>
-    <script src="./js/skel-layers.min.js">
-    </script>
-    <script src="./js/init.js">
-    </script> <noscript>
-        <link href="./css/skel.css" rel="stylesheet">
-        <link href="./css/style.css" rel="stylesheet">
-        <link href="./css/style-xlarge.css" rel="stylesheet">
-    </noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Aref+Ruqaa">
-  </head>
-  <body id="top">
-    <!-- Header -->
-    <header class="skel-layers-fixed" id="header">
-      <!--TOP bar-->
-      <div class="row justify-content-center text-center text-muted ml-n0 mr-n0">
-        <div class="text-center col-md-2"> </div>
-      </div>
-    </header>
-    <!--END TOP bar-->
-    <!-- Main -->
-    <section class="wrapper style1" id="main">
-      <h1 style="font-family: Aref Ruqaa;" align="center">BlimpDrive: An
-        electric paramotor for self-launching and sustaining soaring flights</h1>
-      <br>
-      <div class="col-md-5" align="center"> <img src="images/CedarBeach2.png" style="max-width:30%;height:auto;">
-      </div>
-      <div class="container"> <br>
-        <div class="row" align="center">
-          <section>
-            <h2>Summary</h2>
-            <p>This is a quick description of a quick project. If I make another
-              one I'll do a few things differently, and mainly for this reason
-              I'm not going to post precise design information on the mechanical
-              structure. This said, those with the skill set to put something
-              like this together will be able to self-identify, build something
-              like this by filling in the blanks, and hopefully improve on the
-              version described here.</p>
-            <p> Videos: </p>
-            <p> <a href="https://youtu.be/5pPJ-Z4vVyI">Very short video of just
-                flying, no talking (unlisted)</a></p>
-            <p> My goal here was to make something I'd be able to attach to my
-              pre-existing paragliding equipment. That is, something that
-              wouldn't require a dedicated harness and a dedicated wing, and
-              think this satisfies that goal nicely. My secondary goal was for
-              it to be quiet, and I'm pretty happy in that hearing protection is
-              not required or desirable. I do have something in mind for a
-              truly-whisper quiet paramotor in the future, which will be an
-              altogether different concept. </p>
-            <p> If your main interest is soaring more than motoring, as mine is,
-              this kind of thing can be used for self-launching (getting up to
-              an altitude where natural lift might be used), or for sustaining
-              (extending soaring fights while searching for lift or crossing
-              gaps). The endurance with my 710Wh LiPo battery is about 14
-              minutes as tested, which is a factor of three better than I
-              expected. </p>
-          </section>
-        </div>
-      </div>
-      <div class="col-md-5" align="center"> <img src="images/Breakwater1.png" style="max-width:30%;height:auto;">
-      </div>
-      <div class="container"> <br>
-        <div class="row" align="center">
-          <section>
-            <h2>Construction</h2>
-            <p></p>
-            <ul>
-              8X Aluminum U-Bolts:<br>
-              * Description: 1/4-20 Aluminum, 2" ID<br>
-              * Exemplar: McMaster-Carr P/N 3035T16<br>
-              * Price: $3.48/ea = $34.80
-            </ul>
-            <ul>
-              2X Props:<br>
-              * Description: 32 x 11 carbon fiber, CW/CCW matched pair<br>
-              * Exemplar: T-Motor G32X11<br>
-              * Price: $388.77 per set
-            </ul>
-            <ul>
-              2X Motors:<br>
-              * Description: 130KV, 5.659kW BLDC, 118A peak, 10-14S<br>
-              * Exemplar: T-Motor U13 Ⅱ KV130<br>
-              * Price: $379.90/ea = $825.53
-            </ul>
-            <ul>
-              2X ESC:<br>
-              * Description: 180A, 6-14S<br>
-              * Exemplar: T-Motor Flame 180A HV <br>
-              * Price: $299.95/ea = $599.90
-            </ul>
-            <ul>
-              1X Battery:<br>
-              * Description: 16Ah, 12S, 15C<br>
-              * Exemplar: Tattu TA-PLUS1.0-15C-16000-12S1P-AS150<br>
-              * Comes with two extra pigtailed mating connectors (use one for
-              paramotor and one to make the charging cable) * Price: $646.49
-              after S/H
-            </ul>
-            <ul>
-              1X 5V DC-DC Converter (i.e. "BEC") 1X 5V DC-DC Converter (i.e.
-              "BEC"):<br>
-              *Built into ESCs. Only 1 5V pin is broken out to throttle unit
-            </ul>
-            <ul>
-              1X Charger:<br>
-              * Description: 12S Balance Charger<br>
-              * Exemplar: SKYRC PC1260<br>
-              * Price: $332.99
-            </ul>
-            <ul>
-              1X Throttle: <br>
-              * Ardiuno Nano + Pot. + 3D printing<br>
-              * I have a detailed CAD assembly of this, but not sure I want to
-              share it yet
-            </ul>
-            <ul>
-              1X Carbon Fiber Tube<br>
-              * Made from scratch. Improvement needed with carabiner connecting
-              points
-            </ul>
-          </section>
-        </div>
-      </div>
-      <div class="col-md-5" align="center"> <img src="images/Layup1.png" style="max-width:30%;height:auto;">
-      </div>
-      <div class="container"> <br>
-        <div class="row" align="center">
-          <section>
-            <h2>Ideas</h2>
-            <p></p>
-            <ul>
-              <li>Would likely interfere with reserve deployment, but I have
-                some ideas about this.</li>
-              <li>Considering as it can currently produce ~100lbs of thrust, the
-                thought occurs that with another 50lbs of thrust the drive has
-                enough power to lift me and my gear directly<br>
-                Perhaps a future development, which would require a lot of
-                R&amp;D, would be to have behave as a propulsive emergency
-                fall-arrest device. This might require cyclic control on the
-                props.</li>
-              <li>Drone props are optimized for static thrust/lift. Would be
-                nice to experiment with different (higher) pitches and diameters
-                more easily. Use R/C helicopter hub w/ collective control for
-                testing?</li>
-              <li>Could fit the same battery capacity _within_ the tube using
-                round cells. Would have to handle battery management and break
-                out each cell for charging, though.</li>
-              <li>The carabiner grabbers could be easier to use. Switch to some
-                kind of hinged arrangement? Or a single bolt/thumb screw on each
-                'biner?</li>
-              <li>In making a new tube from scratch, would like to integrate the
-                motor and maybe the ESC mounts right into the structure</li>
-            </ul>
-          </section>
-        </div>
-      </div>
-      <div class="col-md-5" align="center"> <img src="images/Breakwater2.png" style="max-width:30%;height:auto;">
-      </div>
-      <div class="col-md-5" align="center"> <img src="images/Breakwater3.png" style="max-width:30%;height:auto;">
-      </div>
-      <footer id="footer">
-        <div class="container"> <br>
-        </div>
-      </footer>
-    </section>
-  </body>
+<!-- Earlier version of this page laid out by David van Popering -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BlimpDrive Electric Paramotor</title>
+  <meta name="author" content="Justine Haupt">
+  <meta name="theme-color" content="#26364d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amethysta&family=EB+Garamond&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="page home-link"><a href="../">home</a></nav>
+<main class="page subject">
+  <h1 class="section-title">~BlimpDrive~</h1>
+  <p class="subtitle">An electric paramotor for self-launching and sustaining soaring flights</p>
+
+  <figure>
+    <a href="images/CedarBeach2.png"><img src="../images/pages/blimpdrive-CedarBeach2.webp" width="1500" height="898" alt="BlimpDrive in flight at Cedar Beach" loading="lazy"></a>
+  </figure>
+
+  <h2>Summary</h2>
+  <p>This is a quick description of a quick project. If I make another one I'll do a few things differently, and mainly for this reason I'm not going to post precise design information on the mechanical structure. This said, those with the skill set to put something like this together will be able to self-identify, build something like this by filling in the blanks, and hopefully improve on the version described here.</p>
+  <p>Videos: <a href="https://youtu.be/5pPJ-Z4vVyI">Very short video of just flying, no talking (unlisted)</a></p>
+  <p>My goal here was to make something I'd be able to attach to my pre-existing paragliding equipment. That is, something that wouldn't require a dedicated harness and a dedicated wing, and think this satisfies that goal nicely. My secondary goal was for it to be quiet, and I'm pretty happy in that hearing protection is not required or desirable. I do have something in mind for a truly whisper-quiet paramotor in the future, which will be an altogether different concept.</p>
+  <p>If your main interest is soaring more than motoring, as mine is, this kind of thing can be used for self-launching (getting up to an altitude where natural lift might be used), or for sustaining (extending soaring flights while searching for lift or crossing gaps). The endurance with my 710Wh LiPo battery is about 14 minutes as tested, which is a factor of three better than I expected.</p>
+
+  <figure>
+    <a href="images/Breakwater1.png"><img src="../images/pages/blimpdrive-Breakwater1.webp" width="903" height="735" alt="BlimpDrive in flight at the breakwater" loading="lazy"></a>
+  </figure>
+
+  <h2>Construction</h2>
+  <h3>8X Aluminum U-Bolts</h3>
+  <ul>
+    <li>Description: 1/4-20 Aluminum, 2" ID</li>
+    <li>Exemplar: McMaster-Carr P/N 3035T16</li>
+    <li>Price: $3.48/ea = $34.80</li>
+  </ul>
+  <h3>2X Props</h3>
+  <ul>
+    <li>Description: 32 x 11 carbon fiber, CW/CCW matched pair</li>
+    <li>Exemplar: T-Motor G32X11</li>
+    <li>Price: $388.77 per set</li>
+  </ul>
+  <h3>2X Motors</h3>
+  <ul>
+    <li>Description: 130KV, 5.659kW BLDC, 118A peak, 10-14S</li>
+    <li>Exemplar: T-Motor U13 Ⅱ KV130</li>
+    <li>Price: $379.90/ea = $825.53</li>
+  </ul>
+  <h3>2X ESC</h3>
+  <ul>
+    <li>Description: 180A, 6-14S</li>
+    <li>Exemplar: T-Motor Flame 180A HV</li>
+    <li>Price: $299.95/ea = $599.90</li>
+  </ul>
+  <h3>1X Battery</h3>
+  <ul>
+    <li>Description: 16Ah, 12S, 15C</li>
+    <li>Exemplar: Tattu TA-PLUS1.0-15C-16000-12S1P-AS150</li>
+    <li>Comes with two extra pigtailed mating connectors (use one for paramotor and one to make the charging cable)</li>
+    <li>Price: $646.49 after S/H</li>
+  </ul>
+  <h3>1X 5V DC-DC Converter (i.e. "BEC")</h3>
+  <ul>
+    <li>Built into ESCs. Only 1 5V pin is broken out to throttle unit</li>
+  </ul>
+  <h3>1X Charger</h3>
+  <ul>
+    <li>Description: 12S Balance Charger</li>
+    <li>Exemplar: SKYRC PC1260</li>
+    <li>Price: $332.99</li>
+  </ul>
+  <h3>1X Throttle</h3>
+  <ul>
+    <li>Arduino Nano + Pot. + 3D printing</li>
+    <li>I have a detailed CAD assembly of this, but not sure I want to share it yet</li>
+  </ul>
+  <h3>1X Carbon Fiber Tube</h3>
+  <ul>
+    <li>Made from scratch. Improvement needed with carabiner connecting points</li>
+  </ul>
+
+  <figure>
+    <a href="images/Layup1.png"><img src="../images/pages/blimpdrive-Layup1.webp" width="1500" height="902" alt="Carbon fiber layup" loading="lazy"></a>
+  </figure>
+
+  <h2>Ideas</h2>
+  <ul>
+    <li>Would likely interfere with reserve deployment, but I have some ideas about this.</li>
+    <li>Considering as it can currently produce ~100lbs of thrust, the thought occurs that with another 50lbs of thrust the drive has enough power to lift me and my gear directly. Perhaps a future development, which would require a lot of R&amp;D, would be to have it behave as a propulsive emergency fall-arrest device. This might require cyclic control on the props.</li>
+    <li>Drone props are optimized for static thrust/lift. Would be nice to experiment with different (higher) pitches and diameters more easily. Use R/C helicopter hub w/ collective control for testing?</li>
+    <li>Could fit the same battery capacity <i>within</i> the tube using round cells. Would have to handle battery management and break out each cell for charging, though.</li>
+    <li>The carabiner grabbers could be easier to use. Switch to some kind of hinged arrangement? Or a single bolt/thumb screw on each 'biner?</li>
+    <li>In making a new tube from scratch, would like to integrate the motor and maybe the ESC mounts right into the structure</li>
+  </ul>
+
+  <figure>
+    <a href="images/Breakwater2.png"><img src="images/Breakwater2.png" width="1503" height="967" alt="BlimpDrive under a paraglider" loading="lazy"></a>
+  </figure>
+
+  <figure>
+    <a href="images/Breakwater3.png"><img src="../images/pages/blimpdrive-Breakwater3.webp" width="1497" height="927" alt="BlimpDrive in flight, another view" loading="lazy"></a>
+  </figure>
+</main>
+</body>
 </html>

@@ -1,4 +1,4 @@
-/* justine-haupt.com home page
+/* justine-haupt.com: the home page, the subject pages and the 404 page
    The color scheme and starry sky take after Samuel Woronick's
    https://fermi-paradox.space/ (the code and the artwork here are separate). */
 
@@ -10,6 +10,8 @@
   --peach: #ffc791;
   --link: #ffd2a4;
   --rule: #93abc64d;
+  --panel: #4a607d4d;      /* the card behind each subject */
+  --edge: #9db4ce2e;
 
   --sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --name: "Aref Ruqaa", Georgia, serif;
@@ -90,11 +92,11 @@ ul { padding-left: 1.2em; }
 .columns {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 clamp(2.5rem, 6vw, 5.5rem);
+  gap: 0 clamp(1.25rem, 3vw, 2.5rem);
 }
 
 .section-title {
-  margin: 0 0 2.25rem;
+  margin: 0 0 1.5rem;
   color: var(--peach);
   font: 400 1.75rem/1.3 var(--section);
   text-align: center;
@@ -102,11 +104,14 @@ ul { padding-left: 1.2em; }
 
 .item {
   display: grid;
-  grid-template-columns: 9rem minmax(0, 1fr);
+  grid-template-columns: 8.5rem minmax(0, 1fr);
   grid-template-rows: auto 1fr;
-  gap: .4rem 1.5rem;
-  padding: 1.6rem 0;
-  border-top: 1px solid var(--rule);
+  gap: .4rem 1.4rem;
+  margin-bottom: 1.1rem;
+  padding: 1.35rem;
+  border: 1px solid var(--edge);
+  border-radius: 10px;
+  background: var(--panel);
 }
 
 .item > img { grid-row: 1 / 3; width: 100%; border-radius: 3px; }
@@ -144,10 +149,35 @@ ul { padding-left: 1.2em; }
 .colophon p { margin: 0; }
 .colophon .callsign { font-size: 1.4rem; }
 
+/* Subject pages ----------------------------------------------------------- */
+
+.home-link { padding-top: 1.5rem; font-style: italic; }
+
+.subject { max-width: 52rem; padding-top: 1.5rem; padding-bottom: 5rem; }
+.subject h1 { text-wrap: balance; }
+.subject h2 { margin: 3rem 0 .8rem; color: var(--cream); font: 400 1.5rem/1.3 var(--section); }
+.subject h3 { margin: 1.8rem 0 .4rem; color: var(--cream); font: 400 1.12rem/1.4 var(--body); }
+.subject p, .subject ul { margin-bottom: 1rem; }
+.subject li { margin-bottom: .35rem; }
+.subject p, .subject li { overflow-wrap: break-word; }
+.subject .subtitle { margin-top: -.75rem; margin-bottom: 2rem; color: var(--muted); text-align: center; text-wrap: balance; }
+
+figure { margin: 2.5rem 0; text-align: center; }
+figure img { max-height: 85vh; width: auto; margin: 0 auto; border-radius: 3px; background: #fff; }
+figcaption { margin-top: .7rem; color: var(--muted); font-size: .94rem; }
+
+.grid-2, .grid-5 { display: grid; gap: .75rem; align-items: center; }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-5 { grid-template-columns: repeat(5, 1fr); gap: .5rem; }
+.grid-5 img { width: 100%; }
+.pixels { image-rendering: pixelated; }
+
+.files { font: 1rem/1.7 ui-monospace, monospace; overflow-wrap: anywhere; }
+
 /* Narrow screens ---------------------------------------------------------- */
 
 @media (max-width: 1000px) {
-  .item { grid-template-columns: 6.5rem minmax(0, 1fr); gap: .4rem 1.1rem; }
+  .item { grid-template-columns: 5.5rem minmax(0, 1fr); gap: .4rem 1rem; padding: 1.1rem; }
   .item > img.logo { width: 4.25rem; }
   .plate { padding: .4rem 1rem; }
 }
@@ -172,7 +202,7 @@ ul { padding-left: 1.2em; }
   .section-title { margin-bottom: 1.25rem; scroll-margin-top: 1rem; }
 
   /* Picture beside the title, text across the full width below */
-  .item { grid-template-rows: auto auto; gap: .8rem 1rem; align-items: center; }
+  .item { grid-template-columns: 6.5rem minmax(0, 1fr); grid-template-rows: auto auto; gap: .8rem 1rem; align-items: center; }
   .item > img { grid-row: 1; max-height: 8rem; object-fit: contain; }
   .item h3 { grid-column: 2; }
   .item div { grid-column: 1 / -1; font-size: 1rem; }

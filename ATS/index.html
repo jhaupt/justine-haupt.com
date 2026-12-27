@@ -1,95 +1,52 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html><head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atmospheric Turbulence Simulator</title>
+  <meta name="author" content="Justine Haupt">
+  <meta name="theme-color" content="#26364d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amethysta&family=EB+Garamond&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="page home-link"><a href="../">home</a></nav>
+<main class="page subject">
+  <h1 class="section-title">~Atmospheric Turbulence Simulator~</h1>
+  <p>Optical system that simulates the perturbing effects of the atmosphere to create an image of a star with a realistic time-varying PSF. A common apparatus for adaptive optics developers, we use this to simulate putting a sensor "on the sky". Rotating phase screens with a surface structure consistent with the Kolmogorov turbulence frequency spectrum are our atmosphere. A Thorlabs wavefront sensor measures the real-time wavefront shape. The LASSO optic (above) provides the final imaging stage.</p>
 
+  <figure>
+    <a href="ATS.jpg"><img src="../images/pages/ATS-ATS.webp" width="1500" height="1125" alt="LSST Atmospheric Turbulence Simulator" loading="lazy"></a>
+    <figcaption>Apparatus inside darkbox.</figcaption>
+  </figure>
 
+  <figure>
+    <a href="DSCN0023_CC.jpg"><img src="../images/pages/ATS-DSCN0023_CC.webp" width="1311" height="1500" alt="Early version" loading="lazy"></a>
+    <figcaption>Prototype.</figcaption>
+  </figure>
 
+  <figure>
+    <div class="grid-5">
+      <img class="pixels" src="../images/pages/ATS-073013_star1.webp" width="30" height="30" alt="Star 1" loading="lazy">
+      <img class="pixels" src="../images/pages/ATS-073013_star2.webp" width="30" height="30" alt="Star 2" loading="lazy">
+      <img class="pixels" src="../images/pages/ATS-073013_star3.webp" width="30" height="30" alt="Star 3" loading="lazy">
+      <img class="pixels" src="../images/pages/ATS-073013_star4.webp" width="30" height="30" alt="Star 4" loading="lazy">
+      <img class="pixels" src="../images/pages/ATS-073013_star5.webp" width="30" height="30" alt="Star 5" loading="lazy">
+      <a href="073013_wf1.png"><img src="073013_wf1.png" width="826" height="700" alt="Wavefront 1" loading="lazy"></a>
+      <a href="073013_wf2.png"><img src="073013_wf2.png" width="826" height="700" alt="Wavefront 2" loading="lazy"></a>
+      <a href="073013_wf3.png"><img src="073013_wf3.png" width="826" height="700" alt="Wavefront 3" loading="lazy"></a>
+      <a href="073013_wf4.png"><img src="073013_wf4.png" width="826" height="700" alt="Wavefront 4" loading="lazy"></a>
+      <a href="073013_wf5.png"><img src="073013_wf5.png" width="826" height="700" alt="Wavefront 5" loading="lazy"></a>
+    </div>
+    <figcaption>Output: Artificial atmosphere-aberrated stars on top and their associated wavefronts below.</figcaption>
+  </figure>
 
-
-
-
-
-<meta content="text/html; charset=ISO-8859-1" http-equiv="content-type"><title>Atmospheric Turbulence Simulator</title></head><body>
-<table style="text-align: left; width: 90%; height: 32px; margin-left: auto; margin-right: auto;" border="0" cellpadding="2" cellspacing="2">
-<tbody><tr><td style="vertical-align: top; width: 180px; text-align: center; font-family: Georgia;"><small>
-      </small><div style="text-align: left;"><span style="color: rgb(51, 51, 51);"></span><small><a style="text-decoration: none;" href=".."><span style="font-style: italic;">home</span></a><br>
-
-      </small></div><small>
-      <br>
-
-      <br>
-
-      </small><big><big><span style="color: rgb(51, 51, 51);">~Atmospheric Turbulence Simulator~</span></big></big><br>
-
-      <br>
-
-      </td></tr><tr style="font-family: Georgia;">
-      <td style="vertical-align: top;"><span style="color: rgb(51, 51, 51);"> </span><br>
-      
-      <div style="text-align: center;"><span style="color: rgb(51, 51, 51);"></span>Optical
-system that simulates the perturbing effects of the atmosphere to
-create an image of a star with a realistic time-varying PSF. A common
-apparatus for adaptive optics developers, we use this to simulate
-putting a sensor "on the sky". Rotating phase screens with a surface
-structure consistent with the Kolmogorov turbulence frequency spectrum
-are our atmosphere. A Thorlabs wavefront sensor measures the real-time
-wavefront shape. The LASSO optic (above) provides the final imaging stage. <br>
-      </div>
-
-      <br>
-      <br>
-      <br>
-      <div style="text-align: center;"><img style="width: 900px; height: 675px;" alt="LSST Atmospheric Turbulence Simulator" src="ATS.jpg"><br>
-Apparatus inside darkbox.<br>
-      <br>
-      <br>
-      <img style="width: 500px; height: 572px;" alt="early version" src="DSCN0023_CC.jpg"><br>
-Prototype.<br>
-      <br>
-      <br>
-      <table style="text-align: left; width: 80%; margin-left: auto; margin-right: auto;" border="0" cellpadding="2" cellspacing="2">
-        <tbody>
-          <tr>
-            <td style="vertical-align: top; text-align: center;"><img style="width: 200px; height: 200px;" alt="star 1" src="073013_star1.bmp"><br>
-            </td>
-            <td style="vertical-align: top; text-align: center;"><img style="width: 200px; height: 200px;" alt="star 2" src="073013_star2.bmp"><br>
-            </td>
-            <td style="vertical-align: top; text-align: center;"><img style="width: 200px; height: 200px;" alt="star 3" src="073013_star3.bmp"><br>
-            </td>
-            <td style="vertical-align: top; text-align: center;"><img style="width: 200px; height: 200px;" alt="star 4" src="073013_star4.bmp"><br>
-            </td>
-            <td style="vertical-align: top; text-align: center;"><img style="width: 200px; height: 200px;" alt="Star 5" src="073013_star5.bmp"><br>
-            </td>
-          </tr>
-          <tr>
-            <td style="vertical-align: top; text-align: center;"><img style="width: 200px; height: 169px;" alt="wavefront 1" src="073013_wf1.png"><br>
-            </td>
-            <td style="vertical-align: top; text-align: center;"><img style="width: 200px; height: 169px;" alt="wavefront 2" src="073013_wf2.png"><br>
-            </td>
-            <td style="vertical-align: top; text-align: center;"><img style="width: 200px; height: 169px;" alt="wavefront 3" src="073013_wf3.png"><br>
-            </td>
-            <td style="vertical-align: top; text-align: center;"><img style="width: 200px; height: 169px;" alt="wavefront 4" src="073013_wf4.png"><br>
-            </td>
-            <td style="vertical-align: top; text-align: center;"><img style="width: 200px; height: 169px;" alt="wavefront 5" src="073013_wf5.png"><br>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-Output: Artificial atmosphere-aberrated stars on top and their associated wavefronts below.<br>
-      <br>
-      <br>
-      <br>
-      <img style="width: 754px; height: 865px;" alt="Phase screen.s" src="003%20data.bmp"><br>
-Measurements of phase screens from vendor (UC Santa Cruz).<br>
-<br>
-      </div>
-      <span style="color: rgb(51, 51, 51);">
-      <br>
-<br>
-      </span></td>
-    </tr>
-</tbody>
-</table>
-
-  
-
-</body></html>
+  <figure>
+    <a href="003%20data.bmp"><img src="../images/pages/ATS-003_data.webp" width="754" height="865" alt="Phase screens" loading="lazy"></a>
+    <figcaption>Measurements of phase screens from vendor (UC Santa Cruz).</figcaption>
+  </figure>
+</main>
+</body>
+</html>

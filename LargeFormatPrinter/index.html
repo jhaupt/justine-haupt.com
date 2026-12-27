@@ -1,62 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <meta name="description" content="">
-        <meta name="author" content="">
-        <title>Blank Template for Bootstrap</title>
-        <!-- Bootstrap core CSS -->
-        <link href="bootstrap/css/bootstrap.css" rel="stylesheet">
-        <!-- Custom styles for this template -->
-        <link href="style.css" rel="stylesheet">
-        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=EB+Garamond">
-    </head>
-    <body>
-        <div class="container">
-</div>
-        <div class="row">
-            <p class="ml-3"><a href="/"><i>home</i></a></p>
-        </div>
-        <!-- Bootstrap core JavaScript
-    ================================================== -->
-        <!-- Placed at the end of the document so the pages load faster -->
-        <div class="row justify-content-center">
-            <div class="col-md-7 text-center" style="font-family: EB Garamond;">
-                <h3 class="text-center">Large Format Printer</h3>
-                <br>
-                <p>This is open source but I haven't gotten around to properly compiling the build information. For a CAD file of the complete assembly, configuration files, code, complete bill of materials, and as-is build instructions and electrical schematics, see&nbsp;<a href="/LargeFormatPrinter/Build">here</a>.</p>
-                <p>Youtube video:&nbsp;<a href="https://youtu.be/fzByhJ9Smns">https://youtu.be/fzByhJ9Smns</a>.</p>
-                <p>Made it as tall as possible while still fitting inside the basement; Fully enclosed with lightweight shrink-wrap style doors on all sides; 80/20 Aluminum Frame; HEPA filtered exhaust; Quad and mono toolheads with a quick-change kinematic mount; Takes 1.75mm filament; 5 spool holders can each take 3kg spools;Touchscreen control; 5-zone heated build plate (4 12" silicone heater squares plus perimeter nichrome heater wire); Smoke/shutdown system with&nbsp; automatic fire extinguisher backup. There's a smoke sensor on each extruder of each toolhead, plus another two positioned around the machine's fixed electronics. A detection on any one turns off a master relay, and the logic picks off power before the relay.</p>
-                <img src="P1050166.JPG" style="max-width:80%;height:auto;">
-                <p><br><br>The control panel is self-printed in two pieces. Note the easy access to the Duet control boards. Vertical touchscreen is a third-party device connected to a Raspberry Pi, displaying the web interface from the control board in kiosk mode. Power switch and energy consumption monitor are above the screen. On the left note the switches for the HEPA exhaust and lights.</p>
-                <img src="P1050123.JPG" style="max-width:80%;height:auto;">
-                <p><br><br>The 5-zone heated build plate is surfaced with PEI and wrapped with gold mylar for efficiency. Power feed is AC, stepped down from 120v to about 40v with a Variac. Solid-state relays are visible along the left edge. Underneath are toolhead holders with the quad toolhead in storage.</p>
-                <img src="P1050124.JPG" style="max-width:80%;height:auto;">
-                <p><br><br>This bottom-up&nbsp; view shows insulating mylar in other places, the cannibalized IKEA Jansjo lights at the top, the 5 filament guide tubes, and the HAVEN automatic fire extinguisher. The filament guide tubes are sized for 3mm filament even though this machine runs 1.75mm filaments. This proved necessary to reduce friction over the long runs. There's no reason I can think of <i>not</i><span>&nbsp;to use this thick guide tubing in a non-Bowded system.&nbsp;The build plate is kinematically supported on a three-ball in three vee-groove support truss. The balls piston up and via thumb screws (two visible here):</span></p>
-                <img src="P1050131.JPG" style="max-width:100%;height:auto;">
-                <p><br><br>A view of the crossed-rail XY motion system. Two motors for X and two for Y. See rendering below for more info.</p>
-                <img src="P1050132.JPG" style="max-width:100%;height:auto;">
-                <p><br><br>Another view:</p>
-                <img src="P1050125.JPG" style="max-width:80%;height:auto;">
-                <p><br><br>A better view of the solid state relays and cable routing for the build plate.&nbsp;</p>
-                <img src="P1050184.JPG" style="max-width:100%;height:auto;">
-                <p><br><br>The underside of the build plate during construction. The space visible here was filled in with fiberglass insulation and retained with structural wire before covering with the gold mylar. Note the kinematic vee-blocks, each comprised by two parallell steel dowels:</p>
-                <img src="010_HBP.JPG" style="max-width:100%;height:auto;">
-                <p><br><br>The X-Y drive system:</p>
-                <img src="LFPGantry_TopDown_MagentaX_TealY.png" style="max-width:60%;height:auto;">
-                <p><br><br>The main half of the control panel right after initial assembly:</p>
-                <img src="P1040887.JPG" style="max-width:100%;height:auto;">
-                <p><br><br>One of the two toolhead cables (each cable services up to two extruders):</p>
-                <img src="P1040890.JPG" style="max-width:100%;height:auto;">
-                <p><br><br>The quad-toolhead ready to go:</p>
-                <img src="LargeFormatPrinter_QuadToolhead.JPG" style="max-width:100%;height:auto;">
-            </div>
-            <br>
-        </div>
-        <script src="assets/js/jquery.min.js"></script>
-        <script src="assets/js/popper.js"></script>
-        <script src="bootstrap/js/bootstrap.min.js"></script>
-    </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Large Format 3D Printer</title>
+  <meta name="author" content="Justine Haupt">
+  <meta name="theme-color" content="#26364d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amethysta&family=EB+Garamond&display=swap">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="page home-link"><a href="../">home</a></nav>
+<main class="page subject">
+  <h1 class="section-title">~Large Format Printer~</h1>
+  <p>This is open source but I haven't gotten around to properly compiling the build information. For a CAD file of the complete assembly, configuration files, code, complete bill of materials, and as-is build instructions and electrical schematics, see <a href="/LargeFormatPrinter/Build">here</a>.</p>
+  <p>YouTube video: <a href="https://youtu.be/fzByhJ9Smns">https://youtu.be/fzByhJ9Smns</a>.</p>
+  <p>Made it as tall as possible while still fitting inside the basement; Fully enclosed with lightweight shrink-wrap style doors on all sides; 80/20 Aluminum Frame; HEPA filtered exhaust; Quad and mono toolheads with a quick-change kinematic mount; Takes 1.75mm filament; 5 spool holders can each take 3kg spools; Touchscreen control; 5-zone heated build plate (4 12" silicone heater squares plus perimeter nichrome heater wire); Smoke/shutdown system with automatic fire extinguisher backup. There's a smoke sensor on each extruder of each toolhead, plus another two positioned around the machine's fixed electronics. A detection on any one turns off a master relay, and the logic picks off power before the relay.</p>
+
+  <figure>
+    <a href="P1050166.JPG"><img src="../images/pages/LargeFormatPrinter-P1050166.webp" width="1000" height="1500" alt="The large format printer" loading="lazy"></a>
+  </figure>
+  <p>The control panel is self-printed in two pieces. Note the easy access to the Duet control boards. Vertical touchscreen is a third-party device connected to a Raspberry Pi, displaying the web interface from the control board in kiosk mode. Power switch and energy consumption monitor are above the screen. On the left note the switches for the HEPA exhaust and lights.</p>
+
+  <figure>
+    <a href="P1050123.JPG"><img src="../images/pages/LargeFormatPrinter-P1050123.webp" width="1000" height="1500" alt="Control panel" loading="lazy"></a>
+  </figure>
+  <p>The 5-zone heated build plate is surfaced with PEI and wrapped with gold mylar for efficiency. Power feed is AC, stepped down from 120v to about 40v with a Variac. Solid-state relays are visible along the left edge. Underneath are toolhead holders with the quad toolhead in storage.</p>
+
+  <figure>
+    <a href="P1050124.JPG"><img src="../images/pages/LargeFormatPrinter-P1050124.webp" width="1000" height="1500" alt="Heated build plate" loading="lazy"></a>
+  </figure>
+  <p>This bottom-up view shows insulating mylar in other places, the cannibalized IKEA Jansjo lights at the top, the 5 filament guide tubes, and the HAVEN automatic fire extinguisher. The filament guide tubes are sized for 3mm filament even though this machine runs 1.75mm filaments. This proved necessary to reduce friction over the long runs. There's no reason I can think of <i>not</i> to use this thick guide tubing in a non-Bowden system. The build plate is kinematically supported on a three-ball in three vee-groove support truss. The balls piston up and via thumb screws (two visible here):</p>
+
+  <figure>
+    <a href="P1050131.JPG"><img src="../images/pages/LargeFormatPrinter-P1050131.webp" width="1500" height="1000" alt="Bottom-up view of the build plate support" loading="lazy"></a>
+  </figure>
+  <p>A view of the crossed-rail XY motion system. Two motors for X and two for Y. See rendering below for more info.</p>
+
+  <figure>
+    <a href="P1050132.JPG"><img src="../images/pages/LargeFormatPrinter-P1050132.webp" width="1500" height="1000" alt="Crossed-rail XY motion system" loading="lazy"></a>
+  </figure>
+  <p>Another view:</p>
+
+  <figure>
+    <a href="P1050125.JPG"><img src="../images/pages/LargeFormatPrinter-P1050125.webp" width="1000" height="1500" alt="XY motion system, another view" loading="lazy"></a>
+  </figure>
+  <p>A better view of the solid state relays and cable routing for the build plate.</p>
+
+  <figure>
+    <a href="P1050184.JPG"><img src="../images/pages/LargeFormatPrinter-P1050184.webp" width="1500" height="1000" alt="Solid state relays and cable routing" loading="lazy"></a>
+  </figure>
+  <p>The underside of the build plate during construction. The space visible here was filled in with fiberglass insulation and retained with structural wire before covering with the gold mylar. Note the kinematic vee-blocks, each comprised by two parallel steel dowels:</p>
+
+  <figure>
+    <a href="010_HBP.JPG"><img src="../images/pages/LargeFormatPrinter-010_HBP.webp" width="1500" height="1000" alt="Underside of the build plate during construction" loading="lazy"></a>
+  </figure>
+  <p>The X-Y drive system:</p>
+
+  <figure>
+    <a href="LFPGantry_TopDown_MagentaX_TealY.png"><img src="LFPGantry_TopDown_MagentaX_TealY.png" width="874" height="893" alt="X-Y drive system, X in magenta and Y in teal" loading="lazy"></a>
+  </figure>
+  <p>The main half of the control panel right after initial assembly:</p>
+
+  <figure>
+    <a href="P1040887.JPG"><img src="../images/pages/LargeFormatPrinter-P1040887.webp" width="1500" height="1000" alt="Control panel after initial assembly" loading="lazy"></a>
+  </figure>
+  <p>One of the two toolhead cables (each cable services up to two extruders):</p>
+
+  <figure>
+    <a href="P1040890.JPG"><img src="../images/pages/LargeFormatPrinter-P1040890.webp" width="1500" height="1000" alt="Toolhead cable" loading="lazy"></a>
+  </figure>
+  <p>The quad-toolhead ready to go:</p>
+
+  <figure>
+    <a href="LargeFormatPrinter_QuadToolhead.JPG"><img src="../images/pages/LargeFormatPrinter-LargeFormatPrinter_QuadToolhead.webp" width="1500" height="1000" alt="Quad-toolhead" loading="lazy"></a>
+  </figure>
+</main>
+</body>
 </html>

@@ -1,152 +1,106 @@
 <!DOCTYPE html>
-<!--
-    Ion by TEMPLATED
-    templated.co @templatedco
-    Released for free under the Creative Commons Attribution 3.0 license (templated.co/license)
-    ==
-    Modified heavily by David van Popering
-    ==
--->
 <html lang="en">
-
+<!-- Earlier version of this page laid out by David van Popering -->
 <head>
-    <title>Autopilot on a Chevy Bolt</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="icon" href="http://www.skysedge.us/images/favicon.png" sizes="32x32">
-    <meta property="og:image" content="http://www.skysedge.us/images/favicon.png" />
-    <!-- title>Left Sidebar - Ion by TEMPLATED</title-->
-    <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
-    <meta content='autopilot, openpilot, dragonpilot, nvidia, jetons, bolt, self-driving, autonomous' name='keywords'>
-    <meta content='Using openpilot on an NVIDIA Jetson' name='description'>
-    <!--[if lte IE 8]><script src="js/html5shiv.js"></script><![endif]-->
-    <script src="./js/jquery.min.js">
-    </script>
-    <script src="./js/skel.min.js">
-    </script>
-    <script src="./js/skel-layers.min.js">
-    </script>
-    <script src="./js/init.js">
-    </script>
-    <noscript>
-        <link href="./css/skel.css" rel="stylesheet">
-        <link href="./css/style.css" rel="stylesheet">
-        <link href="./css/style-xlarge.css" rel="stylesheet">
-    </noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Aref+Ruqaa">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Autopilot on a Chevy Bolt</title>
+  <meta name="author" content="Justine Haupt">
+  <meta name="theme-color" content="#26364d">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amethysta&family=EB+Garamond&display=swap">
+  <link rel="stylesheet" href="../style.css">
 </head>
+<body>
+<nav class="page home-link"><a href="../">home</a></nav>
+<main class="page subject">
+  <h1 class="section-title">~Endowing a Chevy Bolt with Self-Driving Capabilities Using an Openpilot-Derived System~</h1>
 
-<body id="top">
-    <!-- Header -->
-    <header class="skel-layers-fixed" id="header">
-        <!--TOP bar-->
-        <div class="row justify-content-center text-center text-muted ml-n0 mr-n0">
-            <div class="text-center col-md-2">
-            </div>
-        </div>
-    </header>
-    <!--END TOP bar-->
-    
-    <!-- Main -->
-    <section class="wrapper style1" id="main">
-        <h1 style="font-family: Aref Ruqaa;" align="center">Endowing a Chevy Bolt with Self-Driving Capabilities Using an Openpilot-Derived System</h1>
-        <br>
-        <div class="col-md-5" align="center">
-            <img src="images/mybolt.JPG" style="max-width:30%;height:auto;">
-        </div>
-        <div class="container">
-            <br>
-            <div class="row" align="center">
-                    <section>
-                    <h2>A quick note about the awesome Chevy Bolt</h2>
-                        <p>In my opinion the Chevy Bolt <i>is a better car</i> than the Tesla Model 3. There, I said it. How? Why? The LT version of the Bolt is about $1000 cheaper than the Standard Range Model 3 and has slightly more range (259 miles vs 250), but unlike the Model 3 it has a nicely utilitarian 5-door design, does <i>not</i> have the stupidly minimalist interior design (did you know that in the Model 3 you can't even open the glove box without the touchscreen? Or change the windshield wiper speed? I'm convinced that minimalism in UI design is a fad). <b>There is a place in the world for tactile controls</b>, but Tesla's obsession with reducing every input to the touchscreen is juvenile. Certain controls (like the windshield wipers) MUST be findable by the driver without taking eyes off the road (i.e., by feel alone). This will never be possible with touch screens. </p>
-                        <p>Back to the point, another issue is that in the war against "the right to repair" the Tesla ethos comes with a lot of baggage. Don't get me wrong, I think Elon Musk is an incredibly important force for progress, but let us not pretend it's all good! Meanwhile, Chevy came out with the amazing car they call the Bolt, but unfortunately their marketing department is filled with morons. Harsh, yeah, but hear me out. In 2011 they came out with the Volt, with a V. OK. Around the same time, they rebranded the Daewoo Matiz as the Chevy Spark. OK, cool... except the Spark wasn't an electric car, nor even a hybrid (although they did come out with a variant called the Spark EV a bit later on)! FUCK guys, missed opportunity! So eventually GM is ready to get into the all-electric car game, and they're hatching a design for a really well thought out long-range EV that some were calling the Tesla Killer. And what do they call it? The Bolt, with a B, forever ensuring that everyone who hears the word will mis-hear it as "Volt", which is now discontinued. On top of that, in contrast to Tesla's fanfare-powered press releases, GM has done <i>nothing</i> to build enthusiasm for the Bolt, which at this point seems ever-doomed to be seen as the un-cool Tesla alternative. WHAT A MISSED OPPORTUNITY. There should be a *significant* fan base for this car, and instead I only see another Bolt on the road once every few months. You almost have to wonder if the same execs that killed the GM EV-1 still have an axe to grind. And it really is a great car. The only thing the Bolt doesn't have going for it is autopilot, which is what the rest of this page is about.</p>
-                        		<br>				
-                     <h2>DIY Car Autopilot? Is that really a thing? </h2>
-                        <p>Yes. The main open source software project is called openpilot, has a large community of extremely intelligent and committed developers, and has several spinoffs. In general, people run it on a commercially-available hardware retrofit kit from a company called <a href="https://comma.ai/">Comma</a>, which is also heavily involved in openpilot development. At this point it's possible to use these resources to have pretty reliable <a href="https://www.nhtsa.gov/sites/nhtsa.dot.gov/files/styles/paragraphs_image_crop/public/nhtsa_sae_automation_levels.png?itok=0GsCp1em">L2</a> automation on many 2017-and-newer cars with an easy to install add-on.</p>
-<br>                        
-                        <h2>How is this possible?</h2>
-                        <p>A common safety feature on new cars (since about 2017) called LKAS (Lane Keep Assist System) gently nudges a car back into a lane if a dedicated camera detects that the driver is allowing the car to cross lane boundaries. Because said cars have the electronic power steering system needed for the car to physically steer itself, as well as the CAN bus (Controller Area Network bus) functionality to relay steering commands, this system can be hacked for control from a much more advanced autopilot system. Moreover, many new cars also have ACC (Adaptive Cruise Control), whereby the car can accelerate and brake to maintain the distance to a leading car, meaning velocity commands are also supported over the CAN bus. Cars that have both LKAS and ACC thus have all the electromechanical actuators and communications infrastructure needed to fully control the car by computer. Luckily, even without ACC, most electric cars (like the Bolt) still have all the necessary degrees of freedom because "single pedal mode" allows the accelerator alone to bring the car to a full stop. Taking advantage of that, the signals from the car's accelerator pedal can be intercepted by custom hardware which then sends replacement velocity commands (generated by the autopilot) to the car's EV-ECU (Electric Vehicle Engine Control Unit). The icing on the cake -- the thing that brings it all together -- is that all these CAN bus control signals are accessible via the OBD-II (On-Board Diagnostics-2) port standard, which has been mandatory for all vehicles sold in the US since 1996.
-                        </p><br>
-                        
-                        <h2>The Purpose of this Webpage</h2> 
-                        <p>This page documents my own notes on using a spinoff of openpilot on a Chevy Bolt, which isn't an officially supported car. Integrating this system in a Bolt is made possible by Jason Shuler's development work, with more recent contributions from others. An openpilot wiki for the Bolt is <a href="https://github.com/commaai/openpilot/wiki/Chevy-Bolt">here</a>, but I find it useful to maintain this page separately as the modifications I can describe here are unconstrained by the strict (but warranted) openpilot safety culture. That is, some of what's described on this page may be dangerous if attempted or used by a non-engineer, or someone who otherwise doesn't understand and respect the limitations of the system. These changes include:
-                        <li>Using Arnepilot (an unofficial fork of openpilot) by Arne Schwarck, which adds some cutting edge features and allows the driver-monitoring camera to be disabled, including removing the forward-facing camera</li>
-                        <li>Modifying the comma.ai EON to remove the front-facing camera so that it can be placed separately from the EON (my own hack).</li>
-                        <li>Modifying the comma.ai EON to power it externally and remove the battery, making it tolerant of summertime temperatures (my own hack).
-                        <li>Building a variant of the Comma Pedal (pedal interceptor) that allows it to work on GM cars without modified firmware. This is also documented in the wiki but is included here for completeness (partly my own hack -- worked with Jason Shuler).</li></p>
-                        <h2>General Links</h2>
-                        This page describes a specific incarnation of openpilot on a specific car. For context, see the company actually developing openpilot and selling the retrofit kits for supported cars: <a href="https://comma.ai/">comma.ai</a>
-                         <li><a href="https://discord.com/channels/469524606043160576/539127103853953038">discord</a> -- Openpilot community and developer discussion</li>
- <li><a href="https://github.com/commaai/openpilot/wiki/Chevy-Bolt">Github wiki for the Chevy Bolt</a></li>
- <li><a href="https://github.com/arne182/ArnePilot">Arnepilot fork</a> -- Github for Arnepilot</li>
- <li><a href="https://github.com/JasonJShuler/openpilot">Jason Shuler's Bolt fork</a> -- Github for Bolt-specific version of openpilot (will merge with Arnepilot eventually)</li>
- <li><a href="https://shulerent.com/">Jason Shuler's Tech Blog</a></li>     
- <li><a href="https://www.youtube.com/user/JMPZ11/videos">J. Shuler's Youtube channel</a></li>
-                        <li><a href="https://tinkla.us/index.php/Welcome_to_Tinkla!">Tinkla: Tinkering with Tesla</a> -- There may be information here relevant to running openpilot on an NVIDIA Xavier NX instead of a Comma 2 or Eon.</li>
-                       <br>
-                        <br>
-                        <h2>Configuration Variations</h2>
-            <div class="row justify-content-center">
-                <div class="col-md-7">
-                      <img src="images/openpilot_BoltConfigurations.png" style="max-width:55%;height:auto;"> 
-                </div>
-            </div>
+  <figure>
+    <a href="images/mybolt.JPG"><img src="../images/pages/bolt-mybolt.webp" width="1035" height="553" alt="My Chevy Bolt" loading="lazy"></a>
+  </figure>
 
-<br><br>
-                        <h2>Special Hardware</h2>
-                        <p>Choose subset of hardware bits based on "Configuration Variations" above:</p>
-                    <div style="border:1px dotted black;padding:1em;padding-left:3em">
-                        <h3 class="text-center"><b><i>"Giraffe" Jumper-Configurable Cable Passthrough</i></b></h3>
-                        <h4><i>Custom version for Chevy Bolt by J. Shuler</i></h4>
-											<li><a href="giraffefab/">Gerber files</a></li>
-											<li><a href="giraffeparts/">Parts list</a></li>
-                                <li><a href="https://easyeda.com/jshuler/chevy-bolt-openpilot-giraffe-rev-3">J. Shuler's design page</a></li>
-                    </div><br>
-                    <div style="border:1px dotted black;padding:1em;padding-left:3em">
-                        <h3 class="text-center"><b><i>Bolt-Specific Cable Assembly for Comma Harness</i></b></h3>
-											<li>Schematic and parts described under the "Comma 2" section in the <a href="https://github.com/commaai/openpilot/wiki/Chevy-Bolt">openpilot Bolt wiki</a></li>
-											<li>Note that the 26-pin (socket) connector comes with the Dev version of the Comma Harness, and has wires pigtailed.
+  <h2>A quick note about the awesome Chevy Bolt</h2>
+  <p>In my opinion the Chevy Bolt <i>is a better car</i> than the Tesla Model 3. There, I said it. How? Why? The LT version of the Bolt is about $1000 cheaper than the Standard Range Model 3 and has slightly more range (259 miles vs 250), but unlike the Model 3 it has a nicely utilitarian 5-door design, does <i>not</i> have the stupidly minimalist interior design (did you know that in the Model 3 you can't even open the glove box without the touchscreen? Or change the windshield wiper speed? I'm convinced that minimalism in UI design is a fad). <b>There is a place in the world for tactile controls</b>, but Tesla's obsession with reducing every input to the touchscreen is juvenile. Certain controls (like the windshield wipers) MUST be findable by the driver without taking eyes off the road (i.e., by feel alone). This will never be possible with touch screens.</p>
+  <p>Back to the point, another issue is that in the war against "the right to repair" the Tesla ethos comes with a lot of baggage. Don't get me wrong, I think Elon Musk is an incredibly important force for progress, but let us not pretend it's all good! Meanwhile, Chevy came out with the amazing car they call the Bolt, but unfortunately their marketing department is filled with morons. Harsh, yeah, but hear me out. In 2011 they came out with the Volt, with a V. OK. Around the same time, they rebranded the Daewoo Matiz as the Chevy Spark. OK, cool... except the Spark wasn't an electric car, nor even a hybrid (although they did come out with a variant called the Spark EV a bit later on)! FUCK guys, missed opportunity! So eventually GM is ready to get into the all-electric car game, and they're hatching a design for a really well thought out long-range EV that some were calling the Tesla Killer. And what do they call it? The Bolt, with a B, forever ensuring that everyone who hears the word will mis-hear it as "Volt", which is now discontinued. On top of that, in contrast to Tesla's fanfare-powered press releases, GM has done <i>nothing</i> to build enthusiasm for the Bolt, which at this point seems ever-doomed to be seen as the un-cool Tesla alternative. WHAT A MISSED OPPORTUNITY. There should be a *significant* fan base for this car, and instead I only see another Bolt on the road once every few months. You almost have to wonder if the same execs that killed the GM EV-1 still have an axe to grind. And it really is a great car. The only thing the Bolt doesn't have going for it is autopilot, which is what the rest of this page is about.</p>
 
-                    </div><br>
-                      <div style="border:1px dotted black;padding:1em;padding-left:3em">
-                        <h3 class="text-center"><b><i>Pedal Interceptor</i></b></h3>
-                        <h4><i>This is a new single-sided version with easier access to the DFU (programming mode) pin. Board layout by J. Haupt with direction from J. Shuler.</i></h4>
-											<li><a href="pedalfab/">Gerber files & BOM</a></li>
-											<li><a href="singlesidepedal/">KiCad Files, Gerber files, & BOM for alternate single-side version with better access to DFU (programming mode) pin</a></li>
-											<li><a href="https://shop.advanceautoparts.com/p/bwd-electrical-connector-pt977/10433652-P?utm_medium=ymme">J1 (TPS input) Connector for Chevy Bolt, BWD P/N: PT977 (equivalent to S-1478)</a></li>
-											<li><a href="pedal_Mechanical/BoltMaleTPSConnectorHousing_jshuler.stl">J2 STL file (throttle-out to vehicle mating connector housing)</a></li>
-											<li><a href="https://medium.com/@jfrux/flashing-the-comma-pedal-with-ubuntu-a83fb668f6e2">USB firmware installation instructions</a>
-                                <li> <a href="https://github.com/JasonJShuler/openpilot">Firmware</a></li>
-                                <li> <a href="https://community.comma.ai/wiki/index.php/Comma_Pedal">Wiki</a></li>
-                    </div>					
-								<br><br>      
-								<h2>Modifying and Mounting the Comma EON for External Power and Camera</h2>
-								<p>The Eon is the previous-generation computer platform for openpilot, but the computer performance is identical to the newer Comma 2 (there was no Comma 1... that was the Eon). The improvements in the Comma 2 incorporated the functionality of the Panda Black (GPS and CAN bus interface) internally, improved resistance to the hot sun by removing the internal battery, and added IR illumination LEDs to improve nighttime camera performance.</p>
-<h3>Removing the internal battery and powering the Eon externally:</h3>
-<p>coming soon</p>
-<h3>Removing the internal front facing camera:</h3>
-<p>coming soon</p>								
-<h3>Mounting Eon and camera in alternate location:</h3>
-<p>coming soon</p>								
-								<br>              
-                        <h2>On using the NVIDIA Jetson Nano instead of officially-supported hardware</h2>
-                        <p><b>8/19/20 UPDATE: I'm putting the Jetson project aside for now in favor of getting up and running with official hardware (the comma.ai EON), and modifying such to externalize the camera and remove the battery.</b></p>
-                        <p>Since the introduction of the original Raspberry Pi single-board computer (SBC) in 2012, the SBC market has expanded significantly, with many other manufacturer's jumping on the bandwagon. An increasingly-popular SBC from NVIDIA called the Jetson Nano has a GPU which has been hardware-optimized for AI applications, and it comes in at just over $100. The native OS is a slight variant of Ubuntu, and when coupled with external webcams and a screen, is a cheaper, more powerful, and (presumably) a more extensible alternative to the officially supported openpilot hardware (the Comma 2 and its predecessor, the EON).</p>
-                        <p>Aside from an ongoing tendency toward technological masochism, why use an SBC instead of the Comma 2 or EON? For me, when it comes to an open source project like this I just can't bring myself to spend $1k on an all-in-one specially-packaged smartphone (the Comma 2), which probably isn't going to be able to survive the march toward L3 autonomy, which I'll be less able to experiment with, and which fixes the screen to be co-located with the camera. I need flexibility, damnit! My thinking for the Jetson is that, aside from the development-ease within the "classical" Linux environment offered by Ubuntu on the Jetson, if (when) openpilot or its derivatives get to the point of using side- and rear-facing cameras as will be necessary for L3+ autonomy (Musk is right on about LIDAR being a dead-end by the way... the human head is an existence proof for L5 automation with just TWO cameras and a yaw actuator, if you get my drift), the Jetson should be able to handle it. Just add cameras. Also, the idea of sticking a smartphone-like device to my windshield below the rear-view mirror is, to me, unsavory. We can do better. </p>
-                        <br>
-                        <h2>Installing openpilot on the Jetson</h2>
-                        <p>I got stuck. See note above. My progress is documented <a href="https://github.com/commaai/openpilot/wiki/Installing-OpenPilot-on-an-NVIDIA-Jetson-Nano">here</a>.</p>
-                        References: <a href="https://github.com/commaai/openpilot/tree/master/tools/webcam">Official openpilot installation instructions for Ubuntu</a>; <a href="http://www.nhcue.edu.tw/~jinnliu/teaching/AI17/commaCoding.htm">Jinn Liu's notes on comma/openpilot programming, including alternate installation instructions for openpilot on Ubuntu</a>; <a href="https://medium.com/@comma_ai/self-driving-car-for-free-82e871fe0587">comma.ai demoing openpilot w/ PC</a><br><br>
-                    </section>
-                <div class="3u">
+  <h2>DIY Car Autopilot? Is that really a thing?</h2>
+  <p>Yes. The main open source software project is called openpilot, has a large community of extremely intelligent and committed developers, and has several spinoffs. In general, people run it on a commercially-available hardware retrofit kit from a company called <a href="https://comma.ai/">Comma</a>, which is also heavily involved in openpilot development. At this point it's possible to use these resources to have pretty reliable <a href="https://www.nhtsa.gov/sites/nhtsa.dot.gov/files/styles/paragraphs_image_crop/public/nhtsa_sae_automation_levels.png?itok=0GsCp1em">L2</a> automation on many 2017-and-newer cars with an easy to install add-on.</p>
 
-                </div>
-            </div>
-        </div>
-        <!-- Footer -->
-        <footer id="footer">
-            <div class="container">
-                <br>
-                <br>
-            </div>
-        </footer>
+  <h2>How is this possible?</h2>
+  <p>A common safety feature on new cars (since about 2017) called LKAS (Lane Keep Assist System) gently nudges a car back into a lane if a dedicated camera detects that the driver is allowing the car to cross lane boundaries. Because said cars have the electronic power steering system needed for the car to physically steer itself, as well as the CAN bus (Controller Area Network bus) functionality to relay steering commands, this system can be hacked for control from a much more advanced autopilot system. Moreover, many new cars also have ACC (Adaptive Cruise Control), whereby the car can accelerate and brake to maintain the distance to a leading car, meaning velocity commands are also supported over the CAN bus. Cars that have both LKAS and ACC thus have all the electromechanical actuators and communications infrastructure needed to fully control the car by computer. Luckily, even without ACC, most electric cars (like the Bolt) still have all the necessary degrees of freedom because "single pedal mode" allows the accelerator alone to bring the car to a full stop. Taking advantage of that, the signals from the car's accelerator pedal can be intercepted by custom hardware which then sends replacement velocity commands (generated by the autopilot) to the car's EV-ECU (Electric Vehicle Engine Control Unit). The icing on the cake -- the thing that brings it all together -- is that all these CAN bus control signals are accessible via the OBD-II (On-Board Diagnostics-2) port standard, which has been mandatory for all vehicles sold in the US since 1996.</p>
+
+  <h2>The Purpose of this Webpage</h2>
+  <p>This page documents my own notes on using a spinoff of openpilot on a Chevy Bolt, which isn't an officially supported car. Integrating this system in a Bolt is made possible by Jason Shuler's development work, with more recent contributions from others. An openpilot wiki for the Bolt is <a href="https://github.com/commaai/openpilot/wiki/Chevy-Bolt">here</a>, but I find it useful to maintain this page separately as the modifications I can describe here are unconstrained by the strict (but warranted) openpilot safety culture. That is, some of what's described on this page may be dangerous if attempted or used by a non-engineer, or someone who otherwise doesn't understand and respect the limitations of the system. These changes include:</p>
+  <ul>
+    <li>Using Arnepilot (an unofficial fork of openpilot) by Arne Schwarck, which adds some cutting edge features and allows the driver-monitoring camera to be disabled, including removing the forward-facing camera</li>
+    <li>Modifying the comma.ai EON to remove the front-facing camera so that it can be placed separately from the EON (my own hack).</li>
+    <li>Modifying the comma.ai EON to power it externally and remove the battery, making it tolerant of summertime temperatures (my own hack).</li>
+    <li>Building a variant of the Comma Pedal (pedal interceptor) that allows it to work on GM cars without modified firmware. This is also documented in the wiki but is included here for completeness (partly my own hack -- worked with Jason Shuler).</li>
+  </ul>
+
+  <h2>General Links</h2>
+  <p>This page describes a specific incarnation of openpilot on a specific car. For context, see the company actually developing openpilot and selling the retrofit kits for supported cars: <a href="https://comma.ai/">comma.ai</a></p>
+  <ul>
+    <li><a href="https://discord.com/channels/469524606043160576/539127103853953038">discord</a> -- Openpilot community and developer discussion</li>
+    <li><a href="https://github.com/commaai/openpilot/wiki/Chevy-Bolt">Github wiki for the Chevy Bolt</a></li>
+    <li><a href="https://github.com/arne182/ArnePilot">Arnepilot fork</a> -- Github for Arnepilot</li>
+    <li><a href="https://github.com/JasonJShuler/openpilot">Jason Shuler's Bolt fork</a> -- Github for Bolt-specific version of openpilot (will merge with Arnepilot eventually)</li>
+    <li><a href="https://shulerent.com/">Jason Shuler's Tech Blog</a></li>
+    <li><a href="https://www.youtube.com/user/JMPZ11/videos">J. Shuler's YouTube channel</a></li>
+    <li><a href="https://tinkla.us/index.php/Welcome_to_Tinkla!">Tinkla: Tinkering with Tesla</a> -- There may be information here relevant to running openpilot on an NVIDIA Xavier NX instead of a Comma 2 or Eon.</li>
+  </ul>
+
+  <h2>Configuration Variations</h2>
+
+  <figure>
+    <a href="images/openpilot_BoltConfigurations.png"><img src="../images/pages/bolt-openpilot_BoltConfigurations.webp" width="1500" height="1026" alt="Diagram of openpilot configurations for the Bolt" loading="lazy"></a>
+  </figure>
+
+  <h2>Special Hardware</h2>
+  <p>Choose subset of hardware bits based on "Configuration Variations" above:</p>
+  <h3>"Giraffe" Jumper-Configurable Cable Passthrough</h3>
+  <p><i>Custom version for Chevy Bolt by J. Shuler</i></p>
+  <ul>
+    <li><a href="giraffefab/">Gerber files</a></li>
+    <li><a href="giraffeparts/">Parts list</a></li>
+    <li><a href="https://easyeda.com/jshuler/chevy-bolt-openpilot-giraffe-rev-3">J. Shuler's design page</a></li>
+  </ul>
+  <h3>Bolt-Specific Cable Assembly for Comma Harness</h3>
+  <ul>
+    <li>Schematic and parts described under the "Comma 2" section in the <a href="https://github.com/commaai/openpilot/wiki/Chevy-Bolt">openpilot Bolt wiki</a></li>
+    <li>Note that the 26-pin (socket) connector comes with the Dev version of the Comma Harness, and has wires pigtailed.</li>
+  </ul>
+  <h3>Pedal Interceptor</h3>
+  <p><i>This is a new single-sided version with easier access to the DFU (programming mode) pin. Board layout by J. Haupt with direction from J. Shuler.</i></p>
+  <ul>
+    <li><a href="pedalfab/">Gerber files &amp; BOM</a></li>
+    <li><a href="singlesidepedal/">KiCad Files, Gerber files, &amp; BOM for alternate single-side version with better access to DFU (programming mode) pin</a></li>
+    <li><a href="https://shop.advanceautoparts.com/p/bwd-electrical-connector-pt977/10433652-P?utm_medium=ymme">J1 (TPS input) Connector for Chevy Bolt, BWD P/N: PT977 (equivalent to S-1478)</a></li>
+    <li><a href="pedal_Mechanical/BoltMaleTPSConnectorHousing_jshuler.stl">J2 STL file (throttle-out to vehicle mating connector housing)</a></li>
+    <li><a href="https://medium.com/@jfrux/flashing-the-comma-pedal-with-ubuntu-a83fb668f6e2">USB firmware installation instructions</a></li>
+    <li><a href="https://github.com/JasonJShuler/openpilot">Firmware</a></li>
+    <li><a href="https://community.comma.ai/wiki/index.php/Comma_Pedal">Wiki</a></li>
+  </ul>
+
+  <h2>Modifying and Mounting the Comma EON for External Power and Camera</h2>
+  <p>The Eon is the previous-generation computer platform for openpilot, but the computer performance is identical to the newer Comma 2 (there was no Comma 1... that was the Eon). The improvements in the Comma 2 incorporated the functionality of the Panda Black (GPS and CAN bus interface) internally, improved resistance to the hot sun by removing the internal battery, and added IR illumination LEDs to improve nighttime camera performance.</p>
+  <h3>Removing the internal battery and powering the Eon externally:</h3>
+  <p>coming soon</p>
+  <h3>Removing the internal front facing camera:</h3>
+  <p>coming soon</p>
+  <h3>Mounting Eon and camera in alternate location:</h3>
+  <p>coming soon</p>
+
+  <h2>On using the NVIDIA Jetson Nano instead of officially-supported hardware</h2>
+  <p><b>8/19/20 UPDATE: I'm putting the Jetson project aside for now in favor of getting up and running with official hardware (the comma.ai EON), and modifying such to externalize the camera and remove the battery.</b></p>
+  <p>Since the introduction of the original Raspberry Pi single-board computer (SBC) in 2012, the SBC market has expanded significantly, with many other manufacturers jumping on the bandwagon. An increasingly-popular SBC from NVIDIA called the Jetson Nano has a GPU which has been hardware-optimized for AI applications, and it comes in at just over $100. The native OS is a slight variant of Ubuntu, and when coupled with external webcams and a screen, is a cheaper, more powerful, and (presumably) a more extensible alternative to the officially supported openpilot hardware (the Comma 2 and its predecessor, the EON).</p>
+  <p>Aside from an ongoing tendency toward technological masochism, why use an SBC instead of the Comma 2 or EON? For me, when it comes to an open source project like this I just can't bring myself to spend $1k on an all-in-one specially-packaged smartphone (the Comma 2), which probably isn't going to be able to survive the march toward L3 autonomy, which I'll be less able to experiment with, and which fixes the screen to be co-located with the camera. I need flexibility, damnit! My thinking for the Jetson is that, aside from the development-ease within the "classical" Linux environment offered by Ubuntu on the Jetson, if (when) openpilot or its derivatives get to the point of using side- and rear-facing cameras as will be necessary for L3+ autonomy (Musk is right on about LIDAR being a dead-end by the way... the human head is an existence proof for L5 automation with just TWO cameras and a yaw actuator, if you get my drift), the Jetson should be able to handle it. Just add cameras. Also, the idea of sticking a smartphone-like device to my windshield below the rear-view mirror is, to me, unsavory. We can do better.</p>
+
+  <h2>Installing openpilot on the Jetson</h2>
+  <p>I got stuck. See note above. My progress is documented <a href="https://github.com/commaai/openpilot/wiki/Installing-OpenPilot-on-an-NVIDIA-Jetson-Nano">here</a>.</p>
+  <p>References: <a href="https://github.com/commaai/openpilot/tree/master/tools/webcam">Official openpilot installation instructions for Ubuntu</a>; <a href="http://www.nhcue.edu.tw/~jinnliu/teaching/AI17/commaCoding.htm">Jinn Liu's notes on comma/openpilot programming, including alternate installation instructions for openpilot on Ubuntu</a>; <a href="https://medium.com/@comma_ai/self-driving-car-for-free-82e871fe0587">comma.ai demoing openpilot w/ PC</a></p>
+</main>
+</body>
+</html>
