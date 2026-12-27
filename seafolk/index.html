@@ -4,12 +4,31 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Seafolk Schooner</title>
+  <meta name="description" content="Seafolk, a 60-foot aluminum staysail schooner designed as a liveaboard for small families: sail plan, layout and specifications.">
   <meta name="author" content="Justine Haupt">
   <meta name="theme-color" content="#26364d">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amethysta&family=EB+Garamond&display=swap">
   <link rel="stylesheet" href="../style.css">
+  <style>
+    .drawing { overflow-x: auto; border-radius: 6px; background: #1c2a3f; }
+    .drawing svg, .drawing img { display: block; width: 100%; max-height: none; background: none; border-radius: 0; }
+    .wide > * { min-width: 46rem; }
+    .sails > * { min-width: 36rem; }  /* keeps the sail names readable on a phone */
+    .drawing text { font-family: var(--section); font-size: 50px; text-anchor: middle; }
+    .on-sail text { fill: #1c2a3f; }
+    .on-sail .s { font-size: 40px; }
+    .dim path { fill: none; stroke: #b6c5d9; stroke-width: 2.5; }
+    .dim text { fill: #dfe8f4; font-size: 42px; }
+    .num circle { fill: #fff7ea; stroke: #1c2a3f; stroke-width: 4; }
+    .num text { fill: #1c2a3f; font: 600 38px var(--sans); }
+    .key { columns: 3 12rem; margin: 1rem 0 0; padding-left: 1.6em; color: var(--muted); font-size: .94rem; text-align: left; }
+    .specs { width: 100%; border-collapse: collapse; }
+    .specs th, .specs td { padding: .5rem 0; border-bottom: 1px solid var(--rule); font-weight: 400; text-align: left; vertical-align: top; }
+    .specs th { width: 45%; padding-right: 1rem; color: var(--muted); }
+    @media (min-width: 62rem) { .plans figure { margin-inline: -7rem; } }
+  </style>
 </head>
 <body>
 <nav class="page home-link"><a href="../">home</a></nav>
@@ -21,6 +40,38 @@
   <figure>
     <a href="seafolk1.png"><img src="seafolk1.png" width="921" height="961" alt="The Seafolk schooner under sail, with the hull cut away to show the interior"></a>
   </figure>
+
+  <p>She is a staysail schooner with modern systems under a traditional silhouette. The steering position is indoors, in a faceted pilothouse with windows all around, on a seat that swings to stay level as she heels. Below are the working drawings so far, all taken from the 3D design model.</p>
+
+  <div class="plans">
+  <h2>Sail plan</h2>
+  <figure>
+    <div class="drawing sails"><svg viewBox="0 0 2413 2704" role="img" aria-label="Sail plan of Seafolk, seen from starboard, bow to the right"><rect y="2156" width="2413" height="548" fill="#24405c"/><image href="sail-plan.webp" width="2413" height="2413"/><g class="on-sail"><text x="641" y="1235">Main</text><text class="s" x="641" y="1281">46 m²</text><text x="1078" y="1482">Main staysail</text><text class="s" x="1078" y="1528">31 m²</text><text x="1170" y="826">Top foresail</text><text class="s" x="1170" y="872">12 m²</text><text x="1639" y="1563">Fore staysail</text><text class="s" x="1639" y="1609">24 m²</text><text x="1667" y="1007">Jib</text><text class="s" x="1667" y="1053">42 m²</text></g><g class="dim"><path d="M294 2460v36M2038 2460v36M294 2478H2038"/><text x="1166" y="2464">Length on deck 18.4 m</text><path d="M188 2554v36M2038 2554v36M188 2572H2038"/><text x="1113" y="2558">Hull with stern scoop 19.5 m</text><path d="M190 2648v36M1971 2648v36M190 2666H1971"/><text x="1080" y="2652">Waterline 18.8 m</text><path d="M62 104h36M62 2156h36M80 104V2156"/><text transform="translate(66 1130) rotate(-90)">Above water 21.6 m</text></g></svg></div>
+    <figcaption>Three of the five sails are on booms. The bowsprit carries stays for two headsails, to suit the weather.</figcaption>
+  </figure>
+
+  <h2>Inside, from the side</h2>
+  <figure>
+    <div class="drawing wide"><img src="profile.webp" width="2408" height="718" loading="lazy" alt="The boat cut along her centerline, looking to port, bow to the right"></div>
+    <figcaption>Cut along the centerline, looking to port. Cream marks anything the cut passes through, including the lead ballast along the keel.</figcaption>
+  </figure>
+
+  <h2>Floor plan so far</h2>
+  <figure>
+    <div class="drawing wide"><svg viewBox="0 0 2408 705" role="img" aria-label="Floor plan, bow to the right, with numbered spaces"><image href="floor-plan.webp" width="2408" height="705"/><g class="num"><g transform="translate(220 232)"><circle r="29"/><text y="13">1</text></g><g transform="translate(440 470)"><circle r="29"/><text y="13">2</text></g><g transform="translate(590 215)"><circle r="29"/><text y="13">3</text></g><g transform="translate(630 425)"><circle r="29"/><text y="13">4</text></g><g transform="translate(975 500)"><circle r="29"/><text y="13">5</text></g><g transform="translate(1160 330)"><circle r="29"/><text y="13">6</text></g><g transform="translate(1572 140)"><circle r="29"/><text y="13">7</text></g><g transform="translate(1572 565)"><circle r="29"/><text y="13">7</text></g><g transform="translate(1507 353)"><circle r="29"/><text y="13">8</text></g><g transform="translate(1830 205)"><circle r="29"/><text y="13">9</text></g><g transform="translate(1830 500)"><circle r="29"/><text y="13">9</text></g><g transform="translate(2010 392)"><circle r="29"/><text y="13">10</text></g><g transform="translate(2163 322)"><circle r="29"/><text y="13">11</text></g></g></svg></div>
+    <ol class="key"><li>Machine room</li><li>Workshop</li><li>Galley</li><li>Aft head, with shower and laundry</li><li>Stairs to the pilothouse</li><li>Saloon</li><li>Berths</li><li>Standing desks</li><li>Closets</li><li>Forward head</li><li>Chain locker</li></ol>
+  </figure>
+
+  <h2>Deck plan</h2>
+  <figure>
+    <div class="drawing wide"><img src="deck-plan.webp" width="2378" height="615" loading="lazy" alt="The deck from above, bow to the right"></div>
+    <figcaption>Seen from above without booms and rigging. The blue rectangle is the solar roof over the aft seats.</figcaption>
+  </figure>
+  </div>
+
+  <h2>Specifications</h2>
+  <table class="specs"><tbody><tr><th scope="row">Hull</th><td>Welded aluminum, 7 mm plating, long keel</td></tr><tr><th scope="row">Length on deck</th><td>18.4 m (60′ 3″)</td></tr><tr><th scope="row">Hull length with stern scoop</th><td>19.5 m (63′ 11″)</td></tr><tr><th scope="row">Length with bowsprit and rudder</th><td>22.6 m (74′ 3″)</td></tr><tr><th scope="row">Waterline length</th><td>18.8 m (61′ 7″)</td></tr><tr><th scope="row">Beam</th><td>5.6 m (18′ 4″)</td></tr><tr><th scope="row">Draft</th><td>2.0 m (6′ 8″)</td></tr><tr><th scope="row">Mast height above water</th><td>21.6 m (70′ 11″)</td></tr><tr><th scope="row">Displacement, half loaded</th><td>33.4 t (73,700 lb)</td></tr><tr><th scope="row">Lead ballast</th><td>6.9 t (15,200 lb)</td></tr><tr><th scope="row">Rig</th><td>Staysail schooner, no gaffs</td></tr><tr><th scope="row">Working sail</th><td>155 m² (1,670 sq ft): main 46, jib 42, main staysail 31, fore staysail 24, top foresail 12</td></tr><tr><th scope="row">Propulsion</th><td>120 kW peak electric motor, direct drive</td></tr><tr><th scope="row">Battery</th><td>179 kWh lithium iron phosphate</td></tr><tr><th scope="row">Generator</th><td>20 kW diesel</td></tr><tr><th scope="row">Solar</th><td>About 10 m², on the hard dodger</td></tr><tr><th scope="row">Diesel, fresh water</th><td>About 700 L and 500 L</td></tr><tr><th scope="row">Sleeps</th><td>Two in fixed berths</td></tr></tbody></table>
+  <p style="margin-top:1.2rem;color:var(--muted)">This is a design in progress and nothing has been built yet. The figures are estimates from the model and will change. A naval architect has still to review it.</p>
 </main>
 </body>
 </html>
