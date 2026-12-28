@@ -209,6 +209,23 @@ figcaption { margin-top: .7rem; color: var(--muted); font-size: .94rem; }
   .item > img { grid-row: 1; max-height: 8rem; object-fit: contain; }
   .item h3 { grid-column: 2; }
   .item div { grid-column: 1 / -1; font-size: 1rem; }
+
+  /* The whole box is a button. In index.html, "tap" marks a box that opens
+     something ("away" if that is another site) and "open" marks the link it
+     opens, which is stretched over the box. "quiet" hides that link's own text
+     when it only says "more" or the like. Any other links in the box stay on top. */
+  .tap { position: relative; }
+  .tap h3 { position: relative; padding-right: 1.75rem; }
+  .tap h3::after { content: "\203a"; position: absolute; top: 50%; right: 0; translate: 0 -54%; color: var(--peach); font: 2.1rem/1 var(--section); }
+  .away h3::after { content: "\2197\fe0e"; font: 1.2rem/1 var(--sans); }
+  .open { -webkit-tap-highlight-color: transparent; }
+  .open::after { content: ""; position: absolute; inset: 0; border-radius: 10px; }
+  .open:focus-visible { outline: none; }
+  .open:focus-visible::after { outline: 2px solid var(--peach); }
+  .quiet { font-size: 0; }
+  .item p.quiet { margin: -.6rem 0 0; }
+  .tap a:not(.open) { position: relative; z-index: 1; padding-block: .3rem; }
+  .tap:active { border-color: var(--peach); background: #6a82a366; }
 }
 
 @media (max-width: 480px) {

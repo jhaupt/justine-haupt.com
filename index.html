@@ -10,9 +10,9 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amethysta&family=Aref+Ruqaa&family=EB+Garamond&display=swap">
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
-<body>
+<body ontouchstart="">  <!-- lets iPhones show the pressed state of the boxes -->
 <div class="page">
 
   <header class="masthead">
@@ -39,45 +39,45 @@
       <section aria-labelledby="professional">
         <h2 class="section-title" id="professional">~Professional~</h2>
 
-        <article class="item">
+        <article class="item tap away">
           <img src="images/thumbs/quantum-first-light.webp" width="504" height="336" loading="lazy" alt="">
           <h3>Quantum First Light</h3>
           <div>
-            <p>Brookhaven and Stony Brook Researchers Demonstrate 'Wireless' Capability for Quantum Network: <a href="https://www.bnl.gov/newsroom/news.php?a=123096">DOE Press Release</a></p>
+            <p>Brookhaven and Stony Brook Researchers Demonstrate 'Wireless' Capability for Quantum Network: <a class="open" href="https://www.bnl.gov/newsroom/news.php?a=123096">DOE Press Release</a></p>
             <p>New free-space optical link adds a wireless component to the nation's longest quantum network: <a href="https://phys.org/news/2026-08-free-space-optical-link-wireless.html">Phys.org</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap away">
           <img src="images/thumbs/quantum-networking.webp" width="270" height="180" loading="lazy" alt="">
           <h3>Quantum Networking at BNL</h3>
           <div>
-            <p>PR about our quantum network development initiative: <a href="https://www.bnl.gov/newsroom/news.php?a=119602">BNL News Room</a></p>
+            <p>PR about our quantum network development initiative: <a class="open" href="https://www.bnl.gov/newsroom/news.php?a=119602">BNL News Room</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap away">
           <img class="logo plate" src="images/thumbs/skys-edge.webp" width="278" height="520" loading="lazy" alt="Sky's Edge logo">
           <h3>I have a company</h3>
           <div>
-            <p>Open source technology from <a href="https://www.skysedge.us">Sky's Edge</a></p>
+            <p>Open source technology from <a class="open" href="https://www.skysedge.us">Sky's Edge</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap away">
           <img class="logo" src="images/thumbs/researchgate.webp" width="225" height="225" loading="lazy" alt="ResearchGate logo">
           <h3>All publications to date</h3>
           <div>
-            <p>Research on instrumentation for cosmology, radio astronomy, and quantum instrumentation compiled at <a href="https://www.researchgate.net/profile/J_Haupt/publications">ResearchGate</a></p>
+            <p>Research on instrumentation for cosmology, radio astronomy, and quantum instrumentation compiled at <a class="open" href="https://www.researchgate.net/profile/J_Haupt/publications">ResearchGate</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap away">
           <img src="images/thumbs/calibration-drone.webp" width="520" height="293" loading="lazy" alt="">
           <h3>Calibration Drone for Radio Astronomy</h3>
           <div>
             <p>Fixed-wing drone carrying a calibration radio source for a 21cm radio telescope. We believe that 21cm intensity mapping is the future of dark energy cosmology and airborne beam mapping is a critical piece of the systematics-removal puzzle.</p>
-            <p><a href="https://www.puma.bnl.gov">about the PUMA telescope</a></p>
+            <p><a class="open" href="https://www.puma.bnl.gov">about the PUMA telescope</a></p>
           </div>
         </article>
 
@@ -89,84 +89,84 @@
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/rubin-cryostat.webp" width="259" height="205" loading="lazy" alt="">
           <h3>Vera Rubin Observatory Test and Commissioning Cryostat</h3>
           <div>
-            <p>Cryostat/camera for operating 9-CCD modules of the Large Synoptic Survey Telescope's 189-CCD focal plane array. Several copies of this chamber are being produced, one of which will be installed on the telescope as the Commissioning Camera. Uses closed loop cryogenic refrigeration systems servicing two thermal zones, one for cooling the CCD array and one for the readout electronics. CCD baseplate attaches to low thermal expansion kinematic support structure. <a href="LSSTComCam/index.html">more</a></p>
+            <p>Cryostat/camera for operating 9-CCD modules of the Large Synoptic Survey Telescope's 189-CCD focal plane array. Several copies of this chamber are being produced, one of which will be installed on the telescope as the Commissioning Camera. Uses closed loop cryogenic refrigeration systems servicing two thermal zones, one for cooling the CCD array and one for the readout electronics. CCD baseplate attaches to low thermal expansion kinematic support structure. <a class="open quiet" href="LSSTComCam/index.html">more</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/lasso.webp" width="278" height="235" loading="lazy" alt="">
           <h3>LSST Accurate Star Simulator Optic (LASSO)</h3>
           <div>
-            <p>An f/1.2 lens that emulates the Vera Rubin Observatory telescope for the case of a single star. The optical design is catadioptric: A Schwarzschild Objective modified with a meniscus lens at the output, which compensates the spherical aberration introduced by a flat window as on a vacuum chamber. In appearance it's similar to a Maksutov Cassegrain but is really quite different (the small mirror silvered onto the meniscus lens is the primary mirror). <a href="https://iopscience.iop.org/article/10.1088/1748-0221/10/07/C07003?fromSearchPage=true">paper</a>, <a href="LASSO/index.html">more</a></p>
+            <p>An f/1.2 lens that emulates the Vera Rubin Observatory telescope for the case of a single star. The optical design is catadioptric: A Schwarzschild Objective modified with a meniscus lens at the output, which compensates the spherical aberration introduced by a flat window as on a vacuum chamber. In appearance it's similar to a Maksutov Cassegrain but is really quite different (the small mirror silvered onto the meniscus lens is the primary mirror). <a href="https://iopscience.iop.org/article/10.1088/1748-0221/10/07/C07003?fromSearchPage=true">paper</a><span class="quiet">, <a class="open" href="LASSO/index.html">more</a></span></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/turbulence-simulator.webp" width="520" height="441" loading="lazy" alt="">
           <h3>Atmospheric Turbulence Simulator</h3>
           <div>
-            <p>Optical system that simulates the perturbing effects of the atmosphere to create an image of a star with a realistic time-varying PSF. A common apparatus for adaptive optics developers, we use this to simulate putting a sensor "on the sky". Rotating phase screens with a surface structure consistent with the Kolmogorov turbulence frequency spectrum are our atmosphere. A Thorlabs wavefront sensor measures the real-time wavefront shape. The LASSO optic (above) provides the final imaging stage. <a href="ATS/index.html">more</a></p>
+            <p>Optical system that simulates the perturbing effects of the atmosphere to create an image of a star with a realistic time-varying PSF. A common apparatus for adaptive optics developers, we use this to simulate putting a sensor "on the sky". Rotating phase screens with a surface structure consistent with the Kolmogorov turbulence frequency spectrum are our atmosphere. A Thorlabs wavefront sensor measures the real-time wavefront shape. The LASSO optic (above) provides the final imaging stage. <a class="open quiet" href="ATS/index.html">more</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/xray-exposure-device.webp" width="520" height="390" loading="lazy" alt="">
           <h3>In-vacuum Actuated Radioisotope Carrier (X-ray Exposure Device)</h3>
           <div>
-            <p>A direct drive motor that carries an Iron-55 sample on the armature. Instead of conventional windings a PCB serves as both the stator and the mechanical baseplate making it intrinsically vacuum compatible. The PCB layout software I had access to at the time wasn't well suited to making curved traces on polar coordinates, so a mechanical CAD program (Autodesk Inventor) was used to design the stator PCB, which was as labor intensive as it sounds. <a href="XED/index.html">more</a></p>
+            <p>A direct drive motor that carries an Iron-55 sample on the armature. Instead of conventional windings a PCB serves as both the stator and the mechanical baseplate making it intrinsically vacuum compatible. The PCB layout software I had access to at the time wasn't well suited to making curved traces on polar coordinates, so a mechanical CAD program (Autodesk Inventor) was used to design the stator PCB, which was as labor intensive as it sounds. <a class="open quiet" href="XED/index.html">more</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/single-ccd-cryostat.webp" width="254" height="253" loading="lazy" alt="">
           <h3>Vera Rubin Observatory Single-CCD Test Cryostat</h3>
           <div>
-            <p>CCD testing cryostat in the LSST production cleanroom. Stainless steel chamber with closed loop cooling, x-ray exposure capability, and a window cover on an articulated hinge. Docks to an optical testing station. <a href="TS3/index.html">more</a></p>
+            <p>CCD testing cryostat in the LSST production cleanroom. Stainless steel chamber with closed loop cooling, x-ray exposure capability, and a window cover on an articulated hinge. Docks to an optical testing station. <a class="open quiet" href="TS3/index.html">more</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/optical-tunnel.webp" width="335" height="335" loading="lazy" alt="">
           <h3>Optical tunnels for flat-field illumination</h3>
           <div>
             <p>When suppressing stray light there is such a thing as too many baffles. Baffle edges "glint" however thin they may be and without rigorous analysis one wonders if baffles are doing more harm than good.</p>
-            <p>In the case of an optical tunnel optimized for flat field illumination there should be as few exposed baffles as possible and I make the case that a single well placed primary baffle is optimally effective. <a href="baffles/index.html">more</a></p>
+            <p>In the case of an optical tunnel optimized for flat field illumination there should be as few exposed baffles as possible and I make the case that a single well placed primary baffle is optimally effective. <a class="open quiet" href="baffles/index.html">more</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/lab-camera.webp" width="520" height="347" loading="lazy" alt="">
           <h3>Universal Lab Camera</h3>
           <div>
-            <p>An imaging system with interchangeable lensboard, front and back focus, and an optical target holder with lateral positioning. For imaging anything onto anything, ~90% 3D printed. <a href="MOTS/index.html">more</a></p>
+            <p>An imaging system with interchangeable lensboard, front and back focus, and an optical target holder with lateral positioning. For imaging anything onto anything, ~90% 3D printed. <a class="open quiet" href="MOTS/index.html">more</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/focal-reducer.webp" width="237" height="158" loading="lazy" alt="">
           <h3>Focal Reducer</h3>
           <div>
-            <p>A focal reducer concept design proposal for a 3.5m telescope. <a href="focalreducer/">more</a></p>
+            <p>A focal reducer concept design proposal for a 3.5m telescope. <a class="open quiet" href="focalreducer/">more</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/piezo-ccd.webp" width="270" height="270" loading="lazy" alt="">
           <h3>Coaxial piezo-actuated tip-tilt CCDs</h3>
           <div>
-            <p>A concept for actuating individual CCDs in tip/tilt/piston for integration into an active optics control loop. Dummy CCD is shown. <a href="piezoCCD/index.html">more</a></p>
+            <p>A concept for actuating individual CCDs in tip/tilt/piston for integration into an active optics control loop. Dummy CCD is shown. <a class="open quiet" href="piezoCCD/index.html">more</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/metrology-stand.webp" width="520" height="312" loading="lazy" alt="">
           <h3>Metrological Test Stand for CCD Flatness Characterization</h3>
           <div>
-            <p>Differential measurement system for in-cryostat 9-CCD flatness measurement. Uses two Keyence absolute-distance laser triangulation sensors to compare the surface height of the surface under test (CCD array imaging surface) to an optical reference flat. Concept: Peter Takacs. <a href="TS5/index.html">more</a></p>
+            <p>Differential measurement system for in-cryostat 9-CCD flatness measurement. Uses two Keyence absolute-distance laser triangulation sensors to compare the surface height of the surface under test (CCD array imaging surface) to an optical reference flat. Concept: Peter Takacs. <a class="open quiet" href="TS5/index.html">more</a></p>
           </div>
         </article>
       </section>
@@ -174,56 +174,56 @@
       <section aria-labelledby="off-the-clock">
         <h2 class="section-title" id="off-the-clock">~Off the Clock~</h2>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/seafolk-2.webp" width="520" height="519" loading="lazy" alt="">
           <h3 class="wordmark"><img src="seafolk/seafolk-wordmark-white.svg" width="932" height="410" alt="Seafolk"></h3>
           <div>
-            <p>Liveaboard sailing reimagined. I intend to show that a sailboat, properly designed and sized, can be one's long term primary (only) home. Not a yacht. Not a vacation cruiser. A <i>home</i>. <a href="seafolk/">more</a></p>
+            <p>Liveaboard sailing reimagined. I intend to show that a sailboat, properly designed and sized, can be one's long term primary (only) home. Not a yacht. Not a vacation cruiser. A <i>home</i>. <a class="open quiet" href="seafolk/">more</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/blimpdrive.webp" width="520" height="335" loading="lazy" alt="">
           <h3>BlimpDrive Paramotor</h3>
           <div>
             <p>A simple and quiet paragliding motor.</p>
-            <p><a href="blimpdrive/index.html">NOTES</a></p>
+            <p class="quiet"><a class="open" href="blimpdrive/index.html">NOTES</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/bolt.webp" width="394" height="253" loading="lazy" alt="">
           <h3>Self-Driving Chevy Bolt</h3>
           <div>
             <p>Endowing a Chevy Bolt with Self-Driving Capabilities Using an Openpilot-Derived System.</p>
-            <p><a href="bolt/index.html">NOTES</a></p>
+            <p class="quiet"><a class="open" href="bolt/index.html">NOTES</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap away">
           <img src="images/thumbs/youtube.webp" width="362" height="203" loading="lazy" alt="">
           <h3>YouTube Channel</h3>
           <div>
             <p>Don't subscribe:</p>
-            <p><a href="https://www.youtube.com/channel/UCG23YLEWr7ud7po2LZVozyg?view_as=subscriber">Link to YouTube Channel</a></p>
+            <p><a class="open" href="https://www.youtube.com/channel/UCG23YLEWr7ud7po2LZVozyg?view_as=subscriber">Link to YouTube Channel</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap away">
           <img src="images/thumbs/motor-controller.webp" width="520" height="252" loading="lazy" alt="">
           <h3>Brushless Motor Controller for Robotics</h3>
           <div>
             <p>It's a two-channel controller for fine-positioning (arbitrarily low speed, bi-directional control) of brushless motors. It's open source, but it's also my second product through Sky's Edge.</p>
-            <p><a href="https://www.youtube.com/watch?v=JMXz5tzpq7U">Video</a></p>
+            <p><a class="open" href="https://www.youtube.com/watch?v=JMXz5tzpq7U">Video</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/rotary-cellphone.webp" width="340" height="221" loading="lazy" alt="">
           <h3>Portable Wireless Electronic Digital Rotary Telephone (AKA: Rotary Cellphone)</h3>
           <div>
             <p>A truly usable rotary-dial cellphone to replace my flip phone (I don't use a smart phone). This is a statement against a world of touchscreens, hyperconnectivity, and complacency with big brother watchdogs.</p>
-            <p><a href="rotarycellphone/index.html">Description</a></p>
+            <p class="quiet"><a class="open" href="rotarycellphone/index.html">Description</a></p>
           </div>
         </article>
 
@@ -248,7 +248,7 @@
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/large-format-printer.webp" width="182" height="283" loading="lazy" alt="">
           <h3>Large Format 3D Printer</h3>
           <div>
@@ -260,24 +260,24 @@
               <li>AC powered 5 zone heated build plate.</li>
               <li>Smoke detection safety-shutdown system.</li>
             </ul>
-            <p><a href="https://youtu.be/fzByhJ9Smns">YouTube Video</a> / <a href="LargeFormatPrinter/">more</a></p>
+            <p><a href="https://youtu.be/fzByhJ9Smns">YouTube Video</a><span class="quiet"> / <a class="open" href="LargeFormatPrinter/">more</a></span></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap away">
           <img src="images/thumbs/thingiverse.webp" width="200" height="200" loading="lazy" alt="">
           <h3>Thingiverse Designs</h3>
           <div>
-            <p><a href="https://www.thingiverse.com/jhaupt/designs">Things to print</a></p>
+            <p><a class="open" href="https://www.thingiverse.com/jhaupt/designs">Things to print</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/cg4-schematic.webp" width="520" height="358" loading="lazy" alt="">
           <h3>Drive System for Celestron CG-4 Telescope Mount</h3>
           <div>
             <p>Originally used a PICAXE-based controller with the factory motor kit (more) to steer a heliostat for a spectroheliograph at the solar (not sidereal) rate.</p>
-            <p>Subsequently built a faster drive system with NEMA stepper motors and an Arduino-based controller for a tracking antenna base station for long range drone and balloon flights. Most recently used as a mount for a small radio telescope. <a href="CG4/index.html">more</a></p>
+            <p>Subsequently built a faster drive system with NEMA stepper motors and an Arduino-based controller for a tracking antenna base station for long range drone and balloon flights. Most recently used as a mount for a small radio telescope. <a class="open quiet" href="CG4/index.html">more</a></p>
           </div>
         </article>
 
@@ -289,45 +289,45 @@
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/concertina.webp" width="430" height="346" loading="lazy" alt="">
           <h3>3D Printed Wood That Will Make People Think You're an Idiot</h3>
           <div>
-            <p>After sanding, Hatchbox Wood PLA is so wood-like that if you tell people it's 3D printed they won't believe you. <a href="Concertina/">more</a></p>
+            <p>After sanding, Hatchbox Wood PLA is so wood-like that if you tell people it's 3D printed they won't believe you. <a class="open quiet" href="Concertina/">more</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/gregorian.webp" width="520" height="278" loading="lazy" alt="">
           <h3>Corrected Gregorian Telescope</h3>
           <div>
-            <p>A Gregorian with a sub-aperture corrector for diffraction limited imaging across a .5 degree field of view and 25mm fully illuminated field. Original optical design. This has become a long term back burner project. The OTA mechanical assembly is built but I still need to have the optics made. <a href="gregorian/index.html">more</a></p>
+            <p>A Gregorian with a sub-aperture corrector for diffraction limited imaging across a .5 degree field of view and 25mm fully illuminated field. Original optical design. This has become a long term back burner project. The OTA mechanical assembly is built but I still need to have the optics made. <a class="open quiet" href="gregorian/index.html">more</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/camera-light.webp" width="302" height="302" loading="lazy" alt="">
           <h3>Turn your unwanted 35mm camera into an accent/spot light for $10</h3>
           <div>
-            <p>Cut open a <a href="https://www.ikea.com/us/en/catalog/products/20169658/">Jansjo</a> LED light from IKEA and glue it to the film pressure plate on your old SLR instead of throwing it in the garbage. <a href="cameralight/index.html">more</a></p>
+            <p>Cut open a <a href="https://www.ikea.com/us/en/catalog/products/20169658/">Jansjo</a> LED light from IKEA and glue it to the film pressure plate on your old SLR instead of throwing it in the garbage. <a class="open quiet" href="cameralight/index.html">more</a></p>
             <p>Note: I find the death of film tragic, both for still photography and at the theater.</p>
             <p>Message in a bottle: If anyone has a retired 35mm movie projector (w/ platter system or not) they want taken off their hands please contact me.</p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap">
           <img src="images/thumbs/radio-first-light.webp" width="334" height="334" loading="lazy" alt="">
           <h3>Single-Dish Imaging Radio Telescope</h3>
           <div>
-            <p>Software and hardware development to do radio imaging with a single dish. This is a work in progress that will become the basis for a larger (hopefully open source) effort at the Custer Institute's radio observatory (above). This incarnation uses a HackRFOne software defined radio, a 3D printed patch antenna feed, a ~1m spun aluminum dish (courtesy Tom Feireabend), and modified Celestron CG4 telescope mount (above): <a href="RadioImaging/index.html">more</a></p>
+            <p>Software and hardware development to do radio imaging with a single dish. This is a work in progress that will become the basis for a larger (hopefully open source) effort at the Custer Institute's radio observatory (above). This incarnation uses a HackRFOne software defined radio, a 3D printed patch antenna feed, a ~1m spun aluminum dish (courtesy Tom Feireabend), and modified Celestron CG4 telescope mount (above): <a class="open quiet" href="RadioImaging/index.html">more</a></p>
           </div>
         </article>
 
-        <article class="item">
+        <article class="item tap away">
           <img src="images/thumbs/z-banding.webp" width="265" height="245" loading="lazy" alt="">
           <h3>Z-banding Fixer for 3D Printers</h3>
           <div>
-            <p><a href="https://github.com/jhaupt/ZBandingFixer">A python script that post processes gcode to imprint a periodic structure onto the motion of the Z axis of a 3D printer to compensate for mechanically-intrinsic inconsistent (periodic) Z motion.</a></p>
+            <p><a class="open" href="https://github.com/jhaupt/ZBandingFixer">A python script that post processes gcode to imprint a periodic structure onto the motion of the Z axis of a 3D printer to compensate for mechanically-intrinsic inconsistent (periodic) Z motion.</a></p>
           </div>
         </article>
       </section>
