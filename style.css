@@ -186,7 +186,7 @@ figcaption { margin-top: .7rem; color: var(--muted); font-size: .94rem; }
   .intro { order: -1; }
 
   /* One list that alternates between the two columns, newest first: the first
-     Professional subject, the first Other, the second Professional, and so on.
+     Professional subject, the first Off the Clock, the second Professional, and so on.
      The column headings are hidden. Room here for 30 subjects per column. */
   .columns { display: flex; flex-direction: column; }
   .columns > section { display: contents; }
