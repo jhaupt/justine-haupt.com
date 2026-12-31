@@ -30,10 +30,12 @@
     .subject .lead { max-width: 40rem; margin: 0 auto 1.75rem; color: var(--cream); font-size: 1.12rem; font-weight: 700; font-style: italic; text-align: center; text-wrap: balance; }
     .lead em { font-style: normal; }
     .wordmark img { display: block; width: min(17rem, 70%); height: auto; margin: 0 auto; border-radius: 0; box-shadow: none; }
-    .try { display: grid; grid-template-columns: 25rem minmax(0, 1fr); align-items: center; margin: 2rem auto; overflow: hidden; border: 1px solid var(--edge); border-radius: 10px; background: var(--panel); }
-    .try img { display: block; width: 100%; height: auto; }
-    .try p { margin: 0; padding: 1.2rem 1.6rem; font-size: 1.25rem; text-align: center; text-wrap: balance; }
-    @media (max-width: 700px) { .try { grid-template-columns: 1fr; } }
+    .try { display: grid; grid-template-columns: 19rem minmax(0, 1fr); margin: 2rem auto; overflow: hidden; border: 1px solid var(--edge); border-radius: 10px; background: var(--panel); }
+    .try img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 60% 50%; }
+    .try div { padding: 1.2rem 1.5rem; font-size: .94rem; }
+    .try p:first-child { color: var(--cream); font-size: 1.12rem; }
+    .try p:last-child { margin: 0; }
+    @media (max-width: 700px) { .try { grid-template-columns: 1fr; } .try img { height: auto; } }
     .traits > li { margin-bottom: .8rem; }
     .traits ul { margin: .6rem 0 0; }
     @media (min-width: 62rem) { .plans figure { margin-inline: -7rem; } }
@@ -48,7 +50,10 @@
 
   <aside class="try">
     <a href="../seafolk-vr/" tabindex="-1" aria-hidden="true"><img src="simulator.webp" width="960" height="640" alt=""></a>
-    <p>Take a look at the <a href="../seafolk-vr/"><i>Seafolk Sailing Simulator(!)</i></a></p>
+    <div>
+      <p>The best way to explore the Seafolk Schooner design is via the <a href="../seafolk-vr/"><b>Sailing Simulator</b></a> with a VR headset, but the browser-based version is great too.</p>
+      <p>In addition to exploring the schooner, this is a fully featured physics simulation for sailing, including details like prop walk, sail dynamics including wind shadowing and luffing, current, weather, season, and more. Explore Eastern Long Island with real-world bathymetry and channel markers. Vibe coded, but NOT slop. This simulator has turned into a labor of love to reproduce the feeling of being on the water, with some easter eggs and fun game mechanics included as well.</p>
+    </div>
   </aside>
 
   <h2>Why Liveaboard</h2>
